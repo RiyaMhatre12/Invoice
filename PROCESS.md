@@ -1,0 +1,13 @@
+# Process log
+Record only what really happened. Add a section per working day.
+
+## Day 1 (22 Dec 2026)
+- Planned: inspect dataset, build pipeline.
+- Actual (done by an AI coding assistant): found salesforce/inv-cdip, 350 IDs matching 350 annotation files;
+  wrote pipeline, tests and docs; 10 tests passed on synthetic fixtures.
+- Observations: annotations cover page 1; the download script has no server URL.
+- Decisions: rules before any model; no split until scans exist; annotations not committed.
+- Failed/blocked: PDF host did not resolve in the sandbox. A web search did not confirm the PDF URL pattern.
+- Exposure: all-350 label counts and annotation nspc0030 were viewed before any split.
+- Time spent (yours): _fill in_
+- Next: download PDFs, freeze split, run the baseline.

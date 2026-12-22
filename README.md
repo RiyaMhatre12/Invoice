@@ -1,0 +1,127 @@
+# Invoice Understanding and Extraction
+
+Offline extraction of seven invoice fields from scanned PDFs, with grounded bounding boxes and Label Studio review.
+
+## Status (22 Dec 2026)
+
+| Item | State |
+|---|---|
+| Code: download, split, OCR, baseline, rules, proposals, Label Studio export/import, scoring | Written |
+| `uv run pytest` | 10 passed, using synthetic fixtures only |
+| INV-CDIP PDFs | **Not downloaded** (build sandbox could not reach the host) |
+| Frozen split | **Not created** (needs the PDFs for duplicate grouping) |
+| Development and test runs, metrics | **None exist** |
+| Label Studio | Export/import tested in code only, **never loaded into a running Label Studio** |
+| Screenshots, video, public GitHub repo | Not done |
+
+## Architecture
+
+PDF -> PyMuPDF render (200 DPI, grayscale) -> Tesseract words and boxes -> keyword candidates ->
+typed validation and normalisation -> ranking -> proposals + JSONL record -> Label Studio -> evaluation.
+
+There is no trained model. Rules are offline, explainable and need no GPU. A small layout model should
+only be added if development errors show that selection, not OCR, is the limit.
+
+## Dataset
+
+[INV-CDIP](https://github.com/salesforce/inv-cdip): 350 annotated invoices from the UCSF Industry Documents
+Library. The repository is archived. Licence CC BY-NC 4.0 (non-commercial); the underlying documents have
+their own copyright terms. Scans and annotations are not committed here.
+
+Important limits:
+- Only **page 1** is annotated. An unannotated value predicted from a later page is scored "unknown".
+- The dataset's download script has `<placeholder>` as its server address. The default URL in
+  `config.py` is **unverified**. If it fails, set `INVOICE_PDF_URL`, or save files by hand as `data/pdfs/<id>.pdf`
+  (each document is browsable at `https://www.industrydocuments.ucsf.edu/docs/<id>`).
+
+## Setup
+
+Needs Python 3.11 or 3.12, [uv](https://docs.astral.sh/uv/) and Tesseract 5. CPU only.
+Install Tesseract with `sudo apt install tesseract-ocr`, `brew install tesseract`, or a Windows installer
+(add it to PATH).
+
+```bash
+uv sync --locked
+git clone https://github.com/salesforce/inv-cdip ../inv-cdip
+git -C ../inv-cdip checkout 80a7c2cfb6838f4a02d04257444b528837d6fda9
+cp -r ../inv-cdip/annotation data/inv_cdip/annotation
+uv run pytest
+```
+
+## Workflow (run in this order)
+
+```bash
+uv run invoice download          # fetch PDFs; safe to re-run
+uv run invoice split             # creates the manifest ONCE
+git add data/manifest artifacts && git commit -m "Freeze 200/150 split"
+git log -1 --format=%H           # record this and the manifest SHA-256 below
+uv run invoice validate-split
+
+uv run invoice run development baseline
+uv run invoice run development final
+uv run invoice evaluate development baseline
+uv run invoice evaluate development final
+uv run invoice validate
+```
+
+Then improve `rules.py` using the notebooks (development only). `baseline.py` stays unchanged.
+Notebooks: `uv run jupytext --to notebook --output /tmp/01.ipynb notebooks/01_dataset_exploration.py`,
+or open the `.py` in VS Code and run cell by cell.
+
+### Label Studio review
+Label Studio is installed separately so it does not affect the lock file.
+
+```bash
+uv run invoice ls-export
+export LABEL_STUDIO_LOCAL_FILES_SERVING_ENABLED=true
+export LABEL_STUDIO_LOCAL_FILES_DOCUMENT_ROOT="$PWD/data"
+uvx label-studio start
+```
+1. Create a project; paste `label_studio/labeling_config.xml` under Settings, Labeling Interface.
+2. Settings, Cloud Storage, add **Local files** with path `$PWD/data/pages` (do not sync it).
+3. Import `label_studio/import_tasks.json`.
+4. Accept, delete, edit or add regions, then submit. Export as **JSON** to `label_studio/reviewed_export.json`.
+5. `uv run invoice ls-import label_studio/reviewed_export.json`
+
+### Final test (only after development and review are finished)
+```bash
+git commit -am "Freeze final solution"
+uv run invoice run test baseline
+uv run invoice run test final
+git add outputs/test && git commit -m "Save test predictions before scoring"
+uv run invoice evaluate test baseline
+uv run invoice evaluate test final
+```
+The code refuses to score test documents until both prediction sets exist and are committed.
+
+## Split method
+Pages are grouped if the files are identical or first-page 256-bit difference hashes differ in at most 10 bits.
+Groups are ordered by SHA-256 of `42:<first id>` and fill development up to exactly 200. No labels or
+model results are used. The hash threshold is a first choice: look at the listed duplicate groups before committing.
+Vendor and layout coverage are not balanced, and INV-CDIP annotations carry no vendor label.
+
+- Manifest SHA-256: _pending_
+- Freeze commit: _pending_
+
+## Disclosure
+Before any split existed, the coding assistant counted field labels across all 350 annotations and printed
+one annotation (`nspc0030`) to learn the file format. That document may land in test. Its label words
+"TOTAL DUE" and "YOUR ORDER" appear in the keyword list.
+
+## Results
+None yet. Fill from `reports/test/*.json`.
+
+## Known limitations
+- Handwriting and stamps will often defeat Tesseract.
+- No deskew or denoise yet; add only if development results justify it.
+- Ambiguous numeric dates are read as US month/day; two-digit years 30-99 become 19xx.
+- Values on the line above their label, and table-column layouts, are likely missed.
+- Confidence is a ranking score, not a probability.
+- A bare "total" fills `total_amount`, never `amount_due`.
+- One annotated value per field per document, so repeated occurrences elsewhere fail the location check.
+- Vendor and layout breakdowns, peak GPU memory (no GPU used) and vendor templates are not implemented.
+- PyMuPDF is AGPL-3.0 (or commercial); check that this suits your use.
+
+## Documents
+[DATA_CONTRACTS.md](DATA_CONTRACTS.md), [PROCESS.md](PROCESS.md), [demo outline](evidence/DEMO.md),
+[agent traces](agent_traces/README.md), [schemas](schemas/), [Label Studio config](label_studio/labeling_config.xml).
