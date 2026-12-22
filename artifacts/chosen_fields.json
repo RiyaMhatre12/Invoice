@@ -1,0 +1,9 @@
+{
+  "invoice_number": "Primary key for matching and duplicate-payment checks",
+  "purchase_order_number": "Links the invoice to what was ordered",
+  "invoice_date": "Accounting period and payment terms",
+  "due_date": "Payment scheduling",
+  "amount_due": "What must be paid now",
+  "total_tax": "Tax reporting; annotation label total_tax_amount",
+  "total_amount": "Annotated in INV-CDIP and often confused with amount_due"
+}

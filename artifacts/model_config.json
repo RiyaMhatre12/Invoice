@@ -1,0 +1,11 @@
+{
+  "models": [{
+    "name": "Tesseract LSTM, eng traineddata",
+    "engine_version_in_build_sandbox": "5.3.4",
+    "license": "Apache-2.0",
+    "parameter_count": "Not determined. No official count found/checked; confirm and record before submission (expected far below 4B)."
+  }],
+  "extraction": "Deterministic rules, no learned parameters",
+  "tesseract_config": "--oem 1 --psm 3",
+  "dpi": 200
+}

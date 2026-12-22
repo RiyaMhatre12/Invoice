@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ipynb_checkpoints/
+*.ipynb
+# Source scans and anything containing their content stay local.
+# Annotations are not committed, so test ground truth is not republished here.
+data/inv_cdip/annotation/
+data/pdfs/
+data/pages/
+data/ocr/
+.env

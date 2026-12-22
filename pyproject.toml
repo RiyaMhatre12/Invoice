@@ -1,0 +1,23 @@
+[project]
+name = "invoice-extractor"
+version = "0.1.0"
+description = "Offline invoice understanding and extraction (INV-CDIP)"
+readme = "README.md"
+requires-python = ">=3.11,<3.13"
+dependencies = [
+  "pymupdf>=1.24", "pytesseract>=0.3.13", "pillow>=10", "numpy>=1.26",
+  "pandas>=2.2", "pydantic>=2.7", "jsonschema>=4.22",
+]
+
+[dependency-groups]
+dev = ["pytest>=8", "jupytext>=1.16", "ipykernel>=6"]
+
+[project.scripts]
+invoice = "invoice_extractor.cli:main"
+
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[tool.hatch.build.targets.wheel]
+packages = ["src/invoice_extractor"]
