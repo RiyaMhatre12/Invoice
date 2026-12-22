@@ -1,0 +1,123 @@
+{
+  "$defs": {
+    "Fields": {
+      "additionalProperties": false,
+      "properties": {
+        "invoice_number": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Invoice Number"
+        },
+        "purchase_order_number": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Purchase Order Number"
+        },
+        "invoice_date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Invoice Date"
+        },
+        "due_date": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Due Date"
+        },
+        "amount_due": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Amount Due"
+        },
+        "total_tax": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Total Tax"
+        },
+        "total_amount": {
+          "anyOf": [
+            {
+              "type": "string"
+            },
+            {
+              "type": "null"
+            }
+          ],
+          "title": "Total Amount"
+        }
+      },
+      "required": [
+        "invoice_number",
+        "purchase_order_number",
+        "invoice_date",
+        "due_date",
+        "amount_due",
+        "total_tax",
+        "total_amount"
+      ],
+      "title": "Fields",
+      "type": "object"
+    }
+  },
+  "additionalProperties": false,
+  "properties": {
+    "id": {
+      "title": "Id",
+      "type": "string"
+    },
+    "filename": {
+      "title": "Filename",
+      "type": "string"
+    },
+    "fileurl": {
+      "title": "Fileurl",
+      "type": "string"
+    },
+    "fields": {
+      "$ref": "#/$defs/Fields"
+    }
+  },
+  "required": [
+    "id",
+    "filename",
+    "fileurl",
+    "fields"
+  ],
+  "title": "Extraction",
+  "type": "object"
+}

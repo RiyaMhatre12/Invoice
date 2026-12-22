@@ -1,0 +1,116 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "task_id": {
+      "anyOf": [
+        {
+          "type": "integer"
+        },
+        {
+          "type": "string"
+        }
+      ],
+      "title": "Task Id"
+    },
+    "document_id": {
+      "title": "Document Id",
+      "type": "string"
+    },
+    "proposal_id": {
+      "title": "Proposal Id",
+      "type": "string"
+    },
+    "action": {
+      "enum": [
+        "accept",
+        "reject",
+        "correct_value",
+        "correct_box",
+        "correct_value_and_box",
+        "correct_field",
+        "add"
+      ],
+      "title": "Action",
+      "type": "string"
+    },
+    "field": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Field"
+    },
+    "page": {
+      "title": "Page",
+      "type": "integer"
+    },
+    "original_value": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Original Value"
+    },
+    "corrected_value": {
+      "anyOf": [
+        {
+          "type": "string"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Corrected Value"
+    },
+    "original_box": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "number"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Original Box"
+    },
+    "corrected_box": {
+      "anyOf": [
+        {
+          "items": {
+            "type": "number"
+          },
+          "type": "array"
+        },
+        {
+          "type": "null"
+        }
+      ],
+      "title": "Corrected Box"
+    }
+  },
+  "required": [
+    "task_id",
+    "document_id",
+    "proposal_id",
+    "action",
+    "field",
+    "page",
+    "original_value",
+    "corrected_value",
+    "original_box",
+    "corrected_box"
+  ],
+  "title": "ReviewChange",
+  "type": "object"
+}

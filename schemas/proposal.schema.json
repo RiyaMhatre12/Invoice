@@ -1,0 +1,96 @@
+{
+  "additionalProperties": false,
+  "properties": {
+    "proposal_id": {
+      "title": "Proposal Id",
+      "type": "string"
+    },
+    "document_id": {
+      "title": "Document Id",
+      "type": "string"
+    },
+    "field": {
+      "title": "Field",
+      "type": "string"
+    },
+    "value": {
+      "title": "Value",
+      "type": "string"
+    },
+    "page": {
+      "minimum": 1,
+      "title": "Page",
+      "type": "integer"
+    },
+    "bbox": {
+      "items": {
+        "type": "integer"
+      },
+      "maxItems": 4,
+      "minItems": 4,
+      "title": "Bbox",
+      "type": "array"
+    },
+    "width": {
+      "exclusiveMinimum": 0,
+      "title": "Width",
+      "type": "integer"
+    },
+    "height": {
+      "exclusiveMinimum": 0,
+      "title": "Height",
+      "type": "integer"
+    },
+    "source_text": {
+      "title": "Source Text",
+      "type": "string"
+    },
+    "ocr_confidence": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Ocr Confidence",
+      "type": "number"
+    },
+    "confidence": {
+      "maximum": 1,
+      "minimum": 0,
+      "title": "Confidence",
+      "type": "number"
+    },
+    "rule": {
+      "title": "Rule",
+      "type": "string"
+    },
+    "version": {
+      "title": "Version",
+      "type": "string"
+    },
+    "run_id": {
+      "title": "Run Id",
+      "type": "string"
+    },
+    "selected": {
+      "title": "Selected",
+      "type": "boolean"
+    }
+  },
+  "required": [
+    "proposal_id",
+    "document_id",
+    "field",
+    "value",
+    "page",
+    "bbox",
+    "width",
+    "height",
+    "source_text",
+    "ocr_confidence",
+    "confidence",
+    "rule",
+    "version",
+    "run_id",
+    "selected"
+  ],
+  "title": "Proposal",
+  "type": "object"
+}

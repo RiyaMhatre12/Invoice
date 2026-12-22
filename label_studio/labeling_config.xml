@@ -1,0 +1,14 @@
+<View>
+  <RectangleLabels name="field" toName="scan">
+    <Label value="invoice_number"/>
+    <Label value="purchase_order_number"/>
+    <Label value="invoice_date"/>
+    <Label value="due_date"/>
+    <Label value="amount_due"/>
+    <Label value="total_tax"/>
+    <Label value="total_amount"/>
+  </RectangleLabels>
+  <TextArea name="value" toName="scan" perRegion="true" editable="true" maxSubmissions="1"
+            placeholder="Normalised value"/>
+  <Image name="scan" valueList="$pages" zoom="true" zoomControl="true"/>
+</View>
