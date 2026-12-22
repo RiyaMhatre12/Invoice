@@ -11,3 +11,4 @@ Record only what really happened. Add a section per working day.
 - Exposure: all-350 label counts and annotation nspc0030 were viewed before any split.
 - Time spent (yours): _fill in_
 - Next: download PDFs, freeze split, run the baseline.
+- Split created (200/150). No groups at the 10-bit threshold. Opened the 4 closest pairs (15-17 bits): all different invoices.
