@@ -1,0 +1,4502 @@
+{
+  "ffcy0002": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "fflw0037": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "unknown",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "unknown",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "unknown",
+      "value_and_location": false
+    }
+  },
+  "fjmp0115": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "fjvp0060": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "fmly0054": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "fmnp0115": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "fqwm0045": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "fsgb0114": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "ftkk0067": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "fxxp0137": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "amount_due": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "ggmb0036": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "ggyv0040": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "ghfk0010": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "gjfj0071": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "gmlv0002": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "grdb0022": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "grlf0045": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "grxj0110": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "grxp0028": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "unknown",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "gspv0105": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "gtmk0035": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "unknown",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "gxbd0006": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "gywm0045": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "hgkk0189": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "hjpv0105": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "hmxd0060": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "hnjb0108": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "hsxf0026": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "htkp0045": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "htvh0025": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "hzgk0189": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "hzpx0071": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "jfyb0108": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "jhlk0189": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "jhpj0035": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "jjlh0144": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "jjly0035": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "jjxv0061": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "jkkv0031": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "jnbn0018": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "jykj0071": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "kfkh0042": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "kggw0051": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "kghh0144": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "kllh0042": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "knfk0009": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "ktdb0046": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "kthk0189": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "kykj0062": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "lhxp0073": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "lknk0038": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "lqbv0206": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "lswj0034": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "lybl0010": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "lzch0064": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "lzph0118": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "mfvh0129": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "mhbp0055": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "mhpg0129": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "mjbf0145": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "mjbw0129": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "mjfm0044": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "mjgy0047": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "unknown",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "mjjk0042": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "mjpy0094": {
+    "invoice_number": {
+      "outcome": "unknown",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "unknown",
+      "value_and_location": false
+    }
+  },
+  "mkhn0043": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "mkjb0045": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "mlbd0006": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "mlfm0033": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "mmxh0029": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "mqnk0010": {
+    "invoice_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "msnp0115": {
+    "invoice_number": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "mydf0071": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "mykk0143": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "nkfy0004": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "nlyx0146": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "nmhm0045": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "npnk0035": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "nqll0044": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "nrpv0117": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "nsgn0151": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "nsjj0087": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "nsjj0110": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "nspc0030": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "ntjl0033": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "ntwm0045": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "nznk0010": {
+    "invoice_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "nzwj0042": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "pjbl0010": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "pjld0148": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "pjpk0014": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "pjvc0030": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "pkbf0145": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "pkhg0049": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "pkjv0131": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "plpm0019": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "pmvc0030": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "ppbj0022": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "ppnx0147": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "ppvx0047": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "pyhg0105": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "pyhj0042": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "qggm0045": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "qlnb0036": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "qpjd0006": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "qqgm0078": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "qrmj0107": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "qrnc0051": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "qxgm0044": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "qymd0216": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "qzwy0047": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "rfmj0110": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "rgyg0129": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "rhld0148": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "rhyb0108": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "rjjp0115": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "rkfg0101": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "rndb0044": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "rpbd0105": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "rxbh0038": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "rxbw0181": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "rzwf0071": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "slmb0108": {
+    "invoice_number": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    }
+  },
+  "smmk0117": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "srfw0051": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "sshp0088": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "szkp0031": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "tflj0110": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "tfyx0118": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "tgmf0040": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "thvd0030": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "tnfm0044": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "trlw0028": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "tydw0051": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "xfpy0009": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "xlwv0042": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "xnnj0030": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "xtmh0034": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "xxbc0146": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "yrvf0145": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "ysvb0105": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "yxwd0056": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": true
+    }
+  },
+  "zfgy0035": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "correct",
+      "value_and_location": false
+    }
+  },
+  "zfnp0115": {
+    "invoice_number": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "missed",
+      "value_and_location": false
+    }
+  },
+  "zfvb0105": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  },
+  "zfvn0094": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "zpgl0036": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "unknown",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "zsdc0141": {
+    "invoice_number": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "zxbh0038": {
+    "invoice_number": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "due_date": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "amount_due": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "spurious",
+      "value_and_location": false
+    }
+  },
+  "zzfh0144": {
+    "invoice_number": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    },
+    "purchase_order_number": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "invoice_date": {
+      "outcome": "missed",
+      "value_and_location": false
+    },
+    "due_date": {
+      "outcome": "correct",
+      "value_and_location": true
+    },
+    "amount_due": {
+      "outcome": "spurious",
+      "value_and_location": false
+    },
+    "total_tax": {
+      "outcome": "true_absent",
+      "value_and_location": false
+    },
+    "total_amount": {
+      "outcome": "incorrect",
+      "value_and_location": false
+    }
+  }
+}

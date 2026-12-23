@@ -2,17 +2,15 @@
 
 Offline extraction of seven invoice fields from scanned PDFs, with grounded bounding boxes and Label Studio review.
 
-## Status (22 Dec 2026)
+## Status (23 Dec 2026)
 
 | Item | State |
 |---|---|
-| Code: download, split, OCR, baseline, rules, proposals, Label Studio export/import, scoring | Written |
-| `uv run pytest` | 10 passed, using synthetic fixtures only |
-| INV-CDIP PDFs | **Not downloaded** (build sandbox could not reach the host) |
-| Frozen split | **Not created** (needs the PDFs for duplicate grouping) |
-| Development and test runs, metrics | **None exist** |
-| Label Studio | Export/import tested in code only, **never loaded into a running Label Studio** |
-| Screenshots, video, public GitHub repo | Not done |
+| Scans | 350 downloaded. The bulk download failed (expired server certificate), so `browser_download.py` clicks the UCSF website's own download buttons |
+| Split | Frozen: 200 development, 150 test |
+| Runs | Baseline and final on development and test |
+| Label Studio | 3 development invoices reviewed: accept, correct value, correct box, reject, add |
+| Notebooks | Written, not run |
 
 ## Architecture
 
@@ -107,9 +105,33 @@ Vendor and layout coverage are not balanced, and INV-CDIP annotations carry no v
 Before any split existed, the coding assistant counted field labels across all 350 annotations and printed
 one annotation (`nspc0030`) to learn the file format. That document may land in test. Its label words
 "TOTAL DUE" and "YOUR ORDER" appear in the keyword list.
+- The annotation viewed before the split (`nspc0030`) landed in the **test** set.
 
 ## Results
-None yet. Fill from `reports/test/*.json`.
+
+| Split | System | Precision | Recall | F1 | Value+location F1 | Correct | Incorrect | Missed | Spurious | Unknown |
+|---|---|---|---|---|---|---|---|---|---|---|
+| development | baseline | 0.749 | 0.258 | 0.384 | 0.282 | 185 | 52 | 480 | 10 | 7 |
+| development | final | 0.663 | 0.463 | 0.545 | 0.366 | 332 | 106 | 279 | 63 | 17 |
+| test | baseline | 0.735 | 0.255 | 0.379 | 0.278 | 139 | 41 | 365 | 9 | 4 |
+| test | final | 0.629 | 0.435 | 0.514 | 0.341 | 237 | 83 | 225 | 57 | 9 |
+
+Test, per field:
+
+| Field | Baseline P / R / F1 | Final P / R / F1 | Change in F1 |
+|---|---|---|---|
+| invoice_number | 0.778 / 0.340 / 0.473 | 0.636 / 0.486 / 0.551 | +0.078 |
+| purchase_order_number | 0.550 / 0.297 / 0.386 | 0.355 / 0.297 / 0.324 | -0.062 |
+| invoice_date | 0.900 / 0.304 / 0.455 | 0.906 / 0.520 / 0.661 | +0.206 |
+| due_date | 1.000 / 0.042 / 0.080 | 0.778 / 0.292 / 0.424 | +0.344 |
+| amount_due | 0.688 / 0.169 / 0.272 | 0.614 / 0.415 / 0.495 | +0.224 |
+| total_tax | 0.600 / 0.290 / 0.391 | 0.591 / 0.419 / 0.491 | +0.099 |
+| total_amount | 0.542 / 0.135 / 0.217 | 0.421 / 0.333 / 0.372 | +0.155 |
+
+Frozen code commit: `9b32f9f1522a6483b7f0d88ad4cc81fe56be9ac6` (tag `final-frozen`). Tesseract 5.5.6.20261219. Test OCR: 0.84 s per document.
+
+Details: [comparison report](reports/comparison_report.md), [error analysis](reports/error_analysis.md),
+[screenshots](evidence/screenshots/) (excerpts of scans from the UCSF Industry Documents Library).
 
 ## Known limitations
 - Handwriting and stamps will often defeat Tesseract.

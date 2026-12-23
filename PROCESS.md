@@ -16,3 +16,4 @@ Record only what really happened. Add a section per working day.
 - rules-0.2: ignore 'P.O. Box' as a PO label. PO precision 0.17 to 0.41, recall unchanged; overall F1 0.526 to 0.545.
 - total_tax analysis (15 errors): missing zero values, OCR comma/decimal errors, labels and amounts on separate lines. Reference '00' does not match '0.00' in scoring. Not fixed yet.
 - Reviewed 3 development invoices in Label Studio (ffyb0108, krbj0062, rnfb0105): 12 review changes.
+- Test run and scoring at frozen commit 9b32f9f: baseline F1 0.379, final F1 0.514. No changes after scoring.
