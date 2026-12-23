@@ -1,0 +1,14 @@
+{
+  "run_id": "20261223T123143Z",
+  "system": "baseline",
+  "version": "baseline-1",
+  "split": "test",
+  "frozen_commit": "9b32f9f1522a6483b7f0d88ad4cc81fe56be9ac6",
+  "documents": 150,
+  "failed": 0,
+  "ocr_seconds": 125.6,
+  "files_sha256": {
+    "extractions.jsonl": "d2c80031758b92fdcd48e61bdd5b29458a961690eec491c46fb3a4e763278736",
+    "proposals.jsonl": "828ea0c39df0c188570f2baba51f57b5a6e64dd351d0f94b37d83198926d0644"
+  }
+}

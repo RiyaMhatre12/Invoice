@@ -1,0 +1,14 @@
+{
+  "run_id": "20261223T123638Z",
+  "system": "final",
+  "version": "rules-0.2 (ignore P.O. Box)",
+  "split": "test",
+  "frozen_commit": "9b32f9f1522a6483b7f0d88ad4cc81fe56be9ac6",
+  "documents": 150,
+  "failed": 0,
+  "ocr_seconds": 125.6,
+  "files_sha256": {
+    "extractions.jsonl": "f97ad4363cfc4e68d32a268d269d741af51b00e186b9952b7e8f34f994ca9d14",
+    "proposals.jsonl": "72e3afbf3a21a86f5e0752360e3b2f0ad1b89fc7b9ae6dc86657d4c3a0adf551"
+  }
+}
