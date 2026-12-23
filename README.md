@@ -147,3 +147,6 @@ Details: [comparison report](reports/comparison_report.md), [error analysis](rep
 ## Documents
 [DATA_CONTRACTS.md](DATA_CONTRACTS.md), [PROCESS.md](PROCESS.md), [demo outline](evidence/DEMO.md),
 [agent traces](agent_traces/README.md), [schemas](schemas/), [Label Studio config](label_studio/labeling_config.xml).
+
+## Model
+Tesseract 5.5.6 LSTM, eng traineddata 4.00.00alpha:eng:synth20170629, Apache-2.0. At most about 0.4 million parameters (upper bound from the 401,636-byte LSTM component; exact count not determined). No other model is used.

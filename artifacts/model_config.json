@@ -1,13 +1,14 @@
 {
-  "models": [
-    {
-      "name": "Tesseract LSTM, eng traineddata",
-      "license": "Apache-2.0",
-      "parameter_count": "Not determined. No official count found/checked; confirm and record before submission (expected far below 4B).",
-      "engine_version": "5.5.6.20261219"
-    }
-  ],
-  "extraction": "Deterministic rules, no learned parameters",
-  "tesseract_config": "--oem 1 --psm 3",
-  "dpi": 200
+    "models":  [
+                   {
+                       "name":  "Tesseract LSTM, eng traineddata",
+                       "license":  "Apache-2.0",
+                       "parameter_count":  "At most about 401,636 (upper bound from the 401,636-byte LSTM component, at least 1 byte per weight). Exact count not determined.",
+                       "engine_version":  "5.5.6.20261219",
+                       "traineddata_version":  "4.00.00alpha:eng:synth20170629"
+                   }
+               ],
+    "extraction":  "Deterministic rules, no learned parameters",
+    "tesseract_config":  "--oem 1 --psm 3",
+    "dpi":  200
 }
