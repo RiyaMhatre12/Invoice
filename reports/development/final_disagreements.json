@@ -12,7 +12,7 @@
     "id": "fflb0108",
     "field": "purchase_order_number",
     "outcome": "incorrect",
-    "predicted": "21688",
+    "predicted": "128-688",
     "reference": [
       "12888"
     ]
@@ -70,8 +70,8 @@
   {
     "id": "ffyb0108",
     "field": "purchase_order_number",
-    "outcome": "incorrect",
-    "predicted": "4348",
+    "outcome": "missed",
+    "predicted": null,
     "reference": [
       "351B"
     ]
@@ -308,13 +308,6 @@
   },
   {
     "id": "fpym0047",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "7247-0449",
-    "reference": []
-  },
-  {
-    "id": "fpym0047",
     "field": "invoice_date",
     "outcome": "missed",
     "predicted": null,
@@ -493,13 +486,6 @@
   },
   {
     "id": "fsyl0189",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "56275",
-    "reference": []
-  },
-  {
-    "id": "fsyl0189",
     "field": "invoice_date",
     "outcome": "correct",
     "predicted": "2002-12-12",
@@ -524,13 +510,6 @@
     "reference": [
       "132751"
     ]
-  },
-  {
-    "id": "fsyx0071",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "3590",
-    "reference": []
   },
   {
     "id": "fsyx0071",
@@ -585,13 +564,6 @@
     "reference": [
       "025549"
     ]
-  },
-  {
-    "id": "fxpy0060",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "93447",
-    "reference": []
   },
   {
     "id": "fxpy0060",
@@ -765,8 +737,8 @@
   {
     "id": "gfnk0010",
     "field": "purchase_order_number",
-    "outcome": "incorrect",
-    "predicted": "25065",
+    "outcome": "missed",
+    "predicted": null,
     "reference": [
       "354B"
     ]
@@ -920,13 +892,6 @@
   },
   {
     "id": "gmdy0036",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "2084",
-    "reference": []
-  },
-  {
-    "id": "gmdy0036",
     "field": "amount_due",
     "outcome": "correct",
     "predicted": "92.00",
@@ -1066,13 +1031,6 @@
     "reference": [
       "418001495"
     ]
-  },
-  {
-    "id": "gqgl0036",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "740093",
-    "reference": []
   },
   {
     "id": "gqgl0036",
@@ -1313,13 +1271,6 @@
   },
   {
     "id": "hjbl0010",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "420",
-    "reference": []
-  },
-  {
-    "id": "hjbl0010",
     "field": "amount_due",
     "outcome": "missed",
     "predicted": null,
@@ -1335,13 +1286,6 @@
     "reference": [
       "PR01-005651"
     ]
-  },
-  {
-    "id": "hjfp0094",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "198261",
-    "reference": []
   },
   {
     "id": "hjfp0094",
@@ -1488,13 +1432,6 @@
   },
   {
     "id": "hpfh0022",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "7873",
-    "reference": []
-  },
-  {
-    "id": "hpfh0022",
     "field": "invoice_date",
     "outcome": "missed",
     "predicted": null,
@@ -1546,13 +1483,6 @@
     "reference": [
       "ARC0003317"
     ]
-  },
-  {
-    "id": "hppv0002",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "22426",
-    "reference": []
   },
   {
     "id": "hppv0002",
@@ -1664,13 +1594,6 @@
   },
   {
     "id": "hryb0108",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "25065",
-    "reference": []
-  },
-  {
-    "id": "hryb0108",
     "field": "invoice_date",
     "outcome": "missed",
     "predicted": null,
@@ -1695,13 +1618,6 @@
     "reference": [
       "023939"
     ]
-  },
-  {
-    "id": "htwk0010",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "7003",
-    "reference": []
   },
   {
     "id": "htwk0010",
@@ -1861,13 +1777,6 @@
   },
   {
     "id": "jlld0035",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "12070",
-    "reference": []
-  },
-  {
-    "id": "jlld0035",
     "field": "invoice_date",
     "outcome": "correct",
     "predicted": "1991-05-01",
@@ -1895,26 +1804,12 @@
   },
   {
     "id": "jnkn0094",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "10529",
-    "reference": []
-  },
-  {
-    "id": "jnkn0094",
     "field": "invoice_date",
     "outcome": "missed",
     "predicted": null,
     "reference": [
       "1999-07-15"
     ]
-  },
-  {
-    "id": "jpkf0130",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "91451",
-    "reference": []
   },
   {
     "id": "jpkf0130",
@@ -1967,13 +1862,6 @@
     "reference": [
       "1316.00"
     ]
-  },
-  {
-    "id": "kjkv0031",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "78484",
-    "reference": []
   },
   {
     "id": "kjkv0031",
@@ -2033,13 +1921,6 @@
     "reference": [
       "95116"
     ]
-  },
-  {
-    "id": "krbj0062",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "7566",
-    "reference": []
   },
   {
     "id": "krbj0062",
@@ -2270,8 +2151,8 @@
   {
     "id": "lpkh0169",
     "field": "purchase_order_number",
-    "outcome": "incorrect",
-    "predicted": "820511",
+    "outcome": "missed",
+    "predicted": null,
     "reference": [
       "23647"
     ]
@@ -2302,13 +2183,6 @@
     "reference": [
       "5-075-57293"
     ]
-  },
-  {
-    "id": "lqlh0050",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "727",
-    "reference": []
   },
   {
     "id": "lqlh0050",
@@ -2451,8 +2325,8 @@
   {
     "id": "mmvy0082",
     "field": "purchase_order_number",
-    "outcome": "incorrect",
-    "predicted": "353",
+    "outcome": "missed",
+    "predicted": null,
     "reference": [
       "SJ02749"
     ]
@@ -2555,8 +2429,8 @@
   {
     "id": "mpmb0100",
     "field": "purchase_order_number",
-    "outcome": "incorrect",
-    "predicted": "2959",
+    "outcome": "missed",
+    "predicted": null,
     "reference": [
       "N69106-01"
     ]
@@ -2703,13 +2577,6 @@
   },
   {
     "id": "mtvb0105",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "44674",
-    "reference": []
-  },
-  {
-    "id": "mtvb0105",
     "field": "invoice_date",
     "outcome": "missed",
     "predicted": null,
@@ -2806,13 +2673,6 @@
     "reference": [
       "024927"
     ]
-  },
-  {
-    "id": "mzpy0060",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "7003",
-    "reference": []
   },
   {
     "id": "mzpy0060",
@@ -2923,8 +2783,8 @@
   {
     "id": "nfyb0108",
     "field": "purchase_order_number",
-    "outcome": "incorrect",
-    "predicted": "25065",
+    "outcome": "missed",
+    "predicted": null,
     "reference": [
       "351B"
     ]
@@ -3089,13 +2949,6 @@
   },
   {
     "id": "nlbw0181",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "15268-0155",
-    "reference": []
-  },
-  {
-    "id": "nlbw0181",
     "field": "invoice_date",
     "outcome": "missed",
     "predicted": null,
@@ -3118,13 +2971,6 @@
     "reference": [
       "94083"
     ]
-  },
-  {
-    "id": "nljd0152",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "3050",
-    "reference": []
   },
   {
     "id": "nljd0152",
@@ -3377,13 +3223,6 @@
     ]
   },
   {
-    "id": "pgwj0091",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "5627",
-    "reference": []
-  },
-  {
     "id": "phfm0045",
     "field": "amount_due",
     "outcome": "missed",
@@ -3544,8 +3383,8 @@
   {
     "id": "pplj0110",
     "field": "purchase_order_number",
-    "outcome": "incorrect",
-    "predicted": "21688",
+    "outcome": "missed",
+    "predicted": null,
     "reference": [
       "348C"
     ]
@@ -3581,13 +3420,6 @@
     "reference": [
       "1991-08-31"
     ]
-  },
-  {
-    "id": "ptkv0039",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "200792/DALLAS",
-    "reference": []
   },
   {
     "id": "ptkv0039",
@@ -3627,13 +3459,6 @@
   },
   {
     "id": "pyfm0189",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "56275",
-    "reference": []
-  },
-  {
-    "id": "pyfm0189",
     "field": "total_amount",
     "outcome": "missed",
     "predicted": null,
@@ -3658,6 +3483,13 @@
     "reference": [
       "137079690"
     ]
+  },
+  {
+    "id": "qgkw0037",
+    "field": "purchase_order_number",
+    "outcome": "spurious",
+    "predicted": "8601WJ0289",
+    "reference": []
   },
   {
     "id": "qgkw0037",
@@ -3758,13 +3590,6 @@
   },
   {
     "id": "qlhn0009",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "14636",
-    "reference": []
-  },
-  {
-    "id": "qlhn0009",
     "field": "total_amount",
     "outcome": "spurious",
     "predicted": "27000.00",
@@ -3800,8 +3625,8 @@
   {
     "id": "qmjp0115",
     "field": "purchase_order_number",
-    "outcome": "incorrect",
-    "predicted": "23260",
+    "outcome": "missed",
+    "predicted": null,
     "reference": [
       "006A"
     ]
@@ -3991,13 +3816,6 @@
   },
   {
     "id": "rpxv0061",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "1148",
-    "reference": []
-  },
-  {
-    "id": "rpxv0061",
     "field": "invoice_date",
     "outcome": "missed",
     "predicted": null,
@@ -4093,13 +3911,6 @@
   },
   {
     "id": "rxhv0031",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "53278-0484",
-    "reference": []
-  },
-  {
-    "id": "rxhv0031",
     "field": "total_amount",
     "outcome": "spurious",
     "predicted": "16042.50",
@@ -4113,13 +3924,6 @@
     "reference": [
       "3063"
     ]
-  },
-  {
-    "id": "rypm0019",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "40666",
-    "reference": []
   },
   {
     "id": "rzfp0026",
@@ -4136,13 +3940,6 @@
     "reference": [
       "10052R"
     ]
-  },
-  {
-    "id": "sfbx0063",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "5595",
-    "reference": []
   },
   {
     "id": "sfbx0063",
@@ -4177,13 +3974,6 @@
     "reference": [
       "11804.80"
     ]
-  },
-  {
-    "id": "sfjb0138",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "10386",
-    "reference": []
   },
   {
     "id": "sfjb0138",
@@ -4442,13 +4232,6 @@
   },
   {
     "id": "tjcv0027",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "7927",
-    "reference": []
-  },
-  {
-    "id": "tjcv0027",
     "field": "total_amount",
     "outcome": "correct",
     "predicted": "33.75",
@@ -4464,13 +4247,6 @@
     "reference": [
       "09511"
     ]
-  },
-  {
-    "id": "tjwn0019",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "10136",
-    "reference": []
   },
   {
     "id": "tjwn0019",
@@ -4772,13 +4548,6 @@
   },
   {
     "id": "xkfp0094",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "198261",
-    "reference": []
-  },
-  {
-    "id": "xkfp0094",
     "field": "invoice_date",
     "outcome": "missed",
     "predicted": null,
@@ -4841,8 +4610,8 @@
   {
     "id": "xmjb0108",
     "field": "purchase_order_number",
-    "outcome": "incorrect",
-    "predicted": "21688",
+    "outcome": "missed",
+    "predicted": null,
     "reference": [
       "30052"
     ]
@@ -4929,8 +4698,8 @@
   {
     "id": "xqpv0126",
     "field": "purchase_order_number",
-    "outcome": "incorrect",
-    "predicted": "26603",
+    "outcome": "missed",
+    "predicted": null,
     "reference": [
       "04-90-0205-9251-560"
     ]
@@ -5027,13 +4796,6 @@
   },
   {
     "id": "yxhv0031",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "78484",
-    "reference": []
-  },
-  {
-    "id": "yxhv0031",
     "field": "total_amount",
     "outcome": "spurious",
     "predicted": "20000.00",
@@ -5065,13 +4827,6 @@
     "reference": [
       "0.00"
     ]
-  },
-  {
-    "id": "zhvg0007",
-    "field": "purchase_order_number",
-    "outcome": "spurious",
-    "predicted": "14636",
-    "reference": []
   },
   {
     "id": "zhvg0007",

@@ -4,7 +4,7 @@ import re
 from .baseline import lines_of, union
 from .normalize import normalize
 
-VERSION = "rules-0.1 (untuned: written before any development run)"
+VERSION = "rules-0.2 (ignore P.O. Box)"
 
 # (label phrase, weight). Weight says how specific the phrase is.
 KEYWORDS = {
@@ -35,6 +35,8 @@ def find_labels(words: list[dict], phrase: str):
         if tokens[i:i + len(parts)] == parts:
             if i and tokens[i - 1] in BLOCKED_PREVIOUS.get(phrase, set()):
                 continue
+            if phrase == "po" and tokens[i + 1:i + 2] in (["box"], ["bx"]):
+                continue  # "P.O. Box" is a postal address
             yield words[i:i + len(parts)]
 
 

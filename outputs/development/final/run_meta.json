@@ -1,14 +1,14 @@
 {
-  "run_id": "20261223T052542Z",
+  "run_id": "20261223T052752Z",
   "system": "final",
-  "version": "rules-0.1 (untuned: written before any development run)",
+  "version": "rules-0.2 (ignore P.O. Box)",
   "split": "development",
   "frozen_commit": null,
   "documents": 200,
   "failed": 0,
   "ocr_seconds": 283.3,
   "files_sha256": {
-    "extractions.jsonl": "c7a16ba3f8babd317ec41b8be30684914cd1fd41390248b872172f6c562f1db2",
-    "proposals.jsonl": "958516e59a3dec32fc2b1f17cc434d46a9e850b586207ef064c85c518472a24f"
+    "extractions.jsonl": "f0e4f5e9198afd8266c554934f85ed1284ef71c4e4cea8274b797345505f5d4a",
+    "proposals.jsonl": "1415455a51c7e225d3fbb2799c12b306dbc8126b5f5414f88052620ac40ca810"
   }
 }

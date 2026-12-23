@@ -2,17 +2,17 @@
   "split": "development",
   "system": "final",
   "run": {
-    "run_id": "20261223T052542Z",
+    "run_id": "20261223T052752Z",
     "system": "final",
-    "version": "rules-0.1 (untuned: written before any development run)",
+    "version": "rules-0.2 (ignore P.O. Box)",
     "split": "development",
     "frozen_commit": null,
     "documents": 200,
     "failed": 0,
     "ocr_seconds": 283.3,
     "files_sha256": {
-      "extractions.jsonl": "c7a16ba3f8babd317ec41b8be30684914cd1fd41390248b872172f6c562f1db2",
-      "proposals.jsonl": "958516e59a3dec32fc2b1f17cc434d46a9e850b586207ef064c85c518472a24f"
+      "extractions.jsonl": "f0e4f5e9198afd8266c554934f85ed1284ef71c4e4cea8274b797345505f5d4a",
+      "proposals.jsonl": "1415455a51c7e225d3fbb2799c12b306dbc8126b5f5414f88052620ac40ca810"
     }
   },
   "attempted": 200,
@@ -20,20 +20,20 @@
   "scored": 200,
   "overall_micro": {
     "correct": 332,
-    "incorrect": 116,
-    "missed": 269,
-    "spurious": 98,
-    "unknown": 21,
-    "true_absent": 564,
-    "precision": 0.608058608058608,
+    "incorrect": 106,
+    "missed": 279,
+    "spurious": 63,
+    "unknown": 17,
+    "true_absent": 603,
+    "precision": 0.6626746506986028,
     "recall": 0.4630404463040446,
-    "f1": 0.5257323832145684,
+    "f1": 0.5451559934318556,
     "normalized_value_accuracy": 0.4630404463040446,
     "value_and_location": {
       "correct": 223,
-      "precision": 0.4084249084249084,
+      "precision": 0.44510978043912175,
       "recall": 0.3110181311018131,
-      "f1": 0.35312747426761676
+      "f1": 0.36617405582922824
     }
   },
   "per_field": {
@@ -57,20 +57,20 @@
     },
     "purchase_order_number": {
       "correct": 13,
-      "incorrect": 20,
-      "missed": 15,
-      "spurious": 44,
-      "unknown": 7,
-      "true_absent": 101,
-      "precision": 0.16883116883116883,
+      "incorrect": 10,
+      "missed": 25,
+      "spurious": 9,
+      "unknown": 3,
+      "true_absent": 140,
+      "precision": 0.40625,
       "recall": 0.2708333333333333,
-      "f1": 0.208,
+      "f1": 0.325,
       "normalized_value_accuracy": 0.2708333333333333,
       "value_and_location": {
         "correct": 9,
-        "precision": 0.11688311688311688,
+        "precision": 0.28125,
         "recall": 0.1875,
-        "f1": 0.14400000000000002
+        "f1": 0.225
       }
     },
     "invoice_date": {
