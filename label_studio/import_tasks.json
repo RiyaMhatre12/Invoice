@@ -1,0 +1,2209 @@
+[
+  {
+    "data": {
+      "document_id": "ffyb0108",
+      "pages": [
+        "/data/local-files/?d=pages/ffyb0108/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": []
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "frvp0060",
+      "pages": [
+        "/data/local-files/?d=pages/frvp0060/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "33f25b66ee770570",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 78.07328605200945,
+              "y": 45.16703786191537,
+              "width": 7.505910165484633,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "33f25b66ee770570",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 78.07328605200945,
+              "y": 45.16703786191537,
+              "width": 7.505910165484633,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "text": [
+                "5549904"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "htwk0010",
+      "pages": [
+        "/data/local-files/?d=pages/htwk0010/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "044e38964e97edf8",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 77.54137115839244,
+              "y": 47.30512249443207,
+              "width": 8.628841607565011,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "044e38964e97edf8",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 77.54137115839244,
+              "y": 47.30512249443207,
+              "width": 8.628841607565011,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "text": [
+                "11/80/32"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "nhnd0145",
+      "pages": [
+        "/data/local-files/?d=pages/nhnd0145/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "5b09f531f9087917",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1695,
+            "original_height": 2164,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 55.45722713864307,
+              "y": 52.68022181146026,
+              "width": 6.2536873156342185,
+              "height": 0.9704251386321626,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "5b09f531f9087917",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1695,
+            "original_height": 2164,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 55.45722713864307,
+              "y": 52.68022181146026,
+              "width": 6.2536873156342185,
+              "height": 0.9704251386321626,
+              "rotation": 0,
+              "text": [
+                "023016"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "symf0145",
+      "pages": [
+        "/data/local-files/?d=pages/symf0145/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "3cfa084fa5556c6a",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1695,
+            "original_height": 2164,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 76.7551622418879,
+              "y": 14.279112754158964,
+              "width": 5.6047197640118,
+              "height": 0.9704251386321626,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "3cfa084fa5556c6a",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1695,
+            "original_height": 2164,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 76.7551622418879,
+              "y": 14.279112754158964,
+              "width": 5.6047197640118,
+              "height": 0.9704251386321626,
+              "rotation": 0,
+              "text": [
+                "83502"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "fxpy0060",
+      "pages": [
+        "/data/local-files/?d=pages/fxpy0060/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "03f189f52d2b5da2",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 75.65011820330969,
+              "y": 47.795100222717146,
+              "width": 6.619385342789598,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "03f189f52d2b5da2",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 75.65011820330969,
+              "y": 47.795100222717146,
+              "width": 6.619385342789598,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "text": [
+                "O275549"
+              ]
+            }
+          },
+          {
+            "id": "d3d02690d369d383",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 75.70921985815603,
+              "y": 46.32516703786192,
+              "width": 8.865248226950355,
+              "height": 0.9354120267260579,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "d3d02690d369d383",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 75.70921985815603,
+              "y": 46.32516703786192,
+              "width": 8.865248226950355,
+              "height": 0.9354120267260579,
+              "rotation": 0,
+              "text": [
+                "1992-05-01"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "hqpg0039",
+      "pages": [
+        "/data/local-files/?d=pages/hqpg0039/page_1.png",
+        "/data/local-files/?d=pages/hqpg0039/page_2.png",
+        "/data/local-files/?d=pages/hqpg0039/page_3.png",
+        "/data/local-files/?d=pages/hqpg0039/page_4.png",
+        "/data/local-files/?d=pages/hqpg0039/page_5.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "d180d6040a3c6594",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1653,
+            "original_height": 2142,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 80.8832425892317,
+              "y": 17.647058823529413,
+              "width": 11.01028433151845,
+              "height": 0.8403361344537815,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "d180d6040a3c6594",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1653,
+            "original_height": 2142,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 80.8832425892317,
+              "y": 17.647058823529413,
+              "width": 11.01028433151845,
+              "height": 0.8403361344537815,
+              "rotation": 0,
+              "text": [
+                "10675-4683"
+              ]
+            }
+          },
+          {
+            "id": "5562c57dbf8a6136",
+            "to_name": "scan",
+            "item_index": 3,
+            "original_width": 1653,
+            "original_height": 2142,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 77.19298245614036,
+              "y": 20.354808590102706,
+              "width": 8.832425892317,
+              "height": 1.0737628384687208,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "5562c57dbf8a6136",
+            "to_name": "scan",
+            "item_index": 3,
+            "original_width": 1653,
+            "original_height": 2142,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 77.19298245614036,
+              "y": 20.354808590102706,
+              "width": 8.832425892317,
+              "height": 1.0737628384687208,
+              "rotation": 0,
+              "text": [
+                "1987-02-25"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "nqpl0094",
+      "pages": [
+        "/data/local-files/?d=pages/nqpl0094/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "184a3a4b7621279f",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 12.293144208037825,
+              "y": 11.224944320712694,
+              "width": 6.1465721040189125,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "184a3a4b7621279f",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 12.293144208037825,
+              "y": 11.224944320712694,
+              "width": 6.1465721040189125,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "text": [
+                "1999-05-03"
+              ]
+            }
+          },
+          {
+            "id": "8a87e03a4b5ad105",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 65.54373522458629,
+              "y": 36.080178173719375,
+              "width": 8.983451536643026,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "8a87e03a4b5ad105",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 65.54373522458629,
+              "y": 36.080178173719375,
+              "width": 8.983451536643026,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "text": [
+                "7273060981"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "rnfb0105",
+      "pages": [
+        "/data/local-files/?d=pages/rnfb0105/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "5f31394ba9cd98f4",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2214,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 74.03282532239156,
+              "y": 9.48509485094851,
+              "width": 5.685814771395076,
+              "height": 0.7678410117434508,
+              "rotation": 0,
+              "rectanglelabels": [
+                "purchase_order_number"
+              ]
+            }
+          },
+          {
+            "id": "5f31394ba9cd98f4",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2214,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 74.03282532239156,
+              "y": 9.48509485094851,
+              "width": 5.685814771395076,
+              "height": 0.7678410117434508,
+              "rotation": 0,
+              "text": [
+                "689-8200"
+              ]
+            }
+          },
+          {
+            "id": "4a6802fbc4e6254b",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2214,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 74.50175849941384,
+              "y": 40.01806684733514,
+              "width": 9.55451348182884,
+              "height": 1.3098464317976513,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "4a6802fbc4e6254b",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2214,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 74.50175849941384,
+              "y": 40.01806684733514,
+              "width": 9.55451348182884,
+              "height": 1.3098464317976513,
+              "rotation": 0,
+              "text": [
+                "36090.51"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "xpnx0025",
+      "pages": [
+        "/data/local-files/?d=pages/xpnx0025/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "adc06f7fe01efac2",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 2200,
+            "original_height": 1762,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 90.04545454545455,
+              "y": 89.67082860385925,
+              "width": 4.909090909090909,
+              "height": 1.191827468785471,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "adc06f7fe01efac2",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 2200,
+            "original_height": 1762,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 90.04545454545455,
+              "y": 89.67082860385925,
+              "width": 4.909090909090909,
+              "height": 1.191827468785471,
+              "rotation": 0,
+              "text": [
+                "225.22"
+              ]
+            }
+          },
+          {
+            "id": "6c2fa5b50e66e93b",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 2200,
+            "original_height": 1762,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 75.9090909090909,
+              "y": 6.01589103291714,
+              "width": 6.7272727272727275,
+              "height": 1.4755959137343928,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "6c2fa5b50e66e93b",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 2200,
+            "original_height": 1762,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 75.9090909090909,
+              "y": 6.01589103291714,
+              "width": 6.7272727272727275,
+              "height": 1.4755959137343928,
+              "rotation": 0,
+              "text": [
+                "1997-10-24"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "fydc0210",
+      "pages": [
+        "/data/local-files/?d=pages/fydc0210/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "9696181d05c032b4",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1653,
+            "original_height": 2256,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 65.94071385359952,
+              "y": 76.59574468085107,
+              "width": 5.44464609800363,
+              "height": 1.1081560283687943,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "9696181d05c032b4",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1653,
+            "original_height": 2256,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 65.94071385359952,
+              "y": 76.59574468085107,
+              "width": 5.44464609800363,
+              "height": 1.1081560283687943,
+              "rotation": 0,
+              "text": [
+                "112.14"
+              ]
+            }
+          },
+          {
+            "id": "971d852928066e72",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1653,
+            "original_height": 2256,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 65.94071385359952,
+              "y": 80.85106382978724,
+              "width": 5.44464609800363,
+              "height": 1.0638297872340425,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "971d852928066e72",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1653,
+            "original_height": 2256,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 65.94071385359952,
+              "y": 80.85106382978724,
+              "width": 5.44464609800363,
+              "height": 1.0638297872340425,
+              "rotation": 0,
+              "text": [
+                "859.76"
+              ]
+            }
+          },
+          {
+            "id": "da7f27176ffd5510",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1653,
+            "original_height": 2256,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 73.92619479733817,
+              "y": 34.751773049645394,
+              "width": 7.320024198427102,
+              "height": 1.1081560283687943,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "da7f27176ffd5510",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1653,
+            "original_height": 2256,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 73.92619479733817,
+              "y": 34.751773049645394,
+              "width": 7.320024198427102,
+              "height": 1.1081560283687943,
+              "rotation": 0,
+              "text": [
+                "1984-04-13"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "jpkf0130",
+      "pages": [
+        "/data/local-files/?d=pages/jpkf0130/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "62e8799fa08a19d3",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2117,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 64.83001172332942,
+              "y": 24.752007557864903,
+              "width": 9.847596717467761,
+              "height": 1.1336797354747283,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "62e8799fa08a19d3",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2117,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 64.83001172332942,
+              "y": 24.752007557864903,
+              "width": 9.847596717467761,
+              "height": 1.1336797354747283,
+              "rotation": 0,
+              "text": [
+                "07-53-0031"
+              ]
+            }
+          },
+          {
+            "id": "ed0daeb9fe052a24",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2117,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 76.8464243845252,
+              "y": 24.752007557864903,
+              "width": 7.737397420867526,
+              "height": 1.086443079829948,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "ed0daeb9fe052a24",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2117,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 76.8464243845252,
+              "y": 24.752007557864903,
+              "width": 7.737397420867526,
+              "height": 1.086443079829948,
+              "rotation": 0,
+              "text": [
+                "1982-07-31"
+              ]
+            }
+          },
+          {
+            "id": "d7f890bf7e05bb79",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2117,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 85.8147713950762,
+              "y": 24.23240434577232,
+              "width": 7.268464243845252,
+              "height": 2.1256495040151155,
+              "rotation": 0,
+              "rectanglelabels": [
+                "due_date"
+              ]
+            }
+          },
+          {
+            "id": "d7f890bf7e05bb79",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2117,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 85.8147713950762,
+              "y": 24.23240434577232,
+              "width": 7.268464243845252,
+              "height": 2.1256495040151155,
+              "rotation": 0,
+              "text": [
+                "1982-08-15"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "nfwb0046",
+      "pages": [
+        "/data/local-files/?d=pages/nfwb0046/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "88ba090821c47f49",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1686,
+            "original_height": 2185,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 45.432977461447216,
+              "y": 11.578947368421053,
+              "width": 7.473309608540926,
+              "height": 0.9610983981693364,
+              "rotation": 0,
+              "rectanglelabels": [
+                "purchase_order_number"
+              ]
+            }
+          },
+          {
+            "id": "88ba090821c47f49",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1686,
+            "original_height": 2185,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 45.432977461447216,
+              "y": 11.578947368421053,
+              "width": 7.473309608540926,
+              "height": 0.9610983981693364,
+              "rotation": 0,
+              "text": [
+                "W598492"
+              ]
+            }
+          },
+          {
+            "id": "0ab7440c968c22f8",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1686,
+            "original_height": 2185,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 79.41874258600237,
+              "y": 42.19679633867277,
+              "width": 5.693950177935943,
+              "height": 1.1899313501144164,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "0ab7440c968c22f8",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1686,
+            "original_height": 2185,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 79.41874258600237,
+              "y": 42.19679633867277,
+              "width": 5.693950177935943,
+              "height": 1.1899313501144164,
+              "rotation": 0,
+              "text": [
+                "10.04"
+              ]
+            }
+          },
+          {
+            "id": "ab29206449998bd3",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1686,
+            "original_height": 2185,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 55.338078291814945,
+              "y": 11.578947368421053,
+              "width": 8.600237247924081,
+              "height": 1.0068649885583525,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "ab29206449998bd3",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1686,
+            "original_height": 2185,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 55.338078291814945,
+              "y": 11.578947368421053,
+              "width": 8.600237247924081,
+              "height": 1.0068649885583525,
+              "rotation": 0,
+              "text": [
+                "1987-12-30"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "qpgm0045",
+      "pages": [
+        "/data/local-files/?d=pages/qpgm0045/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "946628969081ecd5",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 2486,
+            "original_height": 3219,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 70.43443282381335,
+              "y": 19.509164336750544,
+              "width": 5.913113435237329,
+              "height": 1.1183597390493942,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "946628969081ecd5",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 2486,
+            "original_height": 3219,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 70.43443282381335,
+              "y": 19.509164336750544,
+              "width": 5.913113435237329,
+              "height": 1.1183597390493942,
+              "rotation": 0,
+              "text": [
+                "12068"
+              ]
+            }
+          },
+          {
+            "id": "4ac61f6e0fed231e",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 2486,
+            "original_height": 3219,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 70.19308125502816,
+              "y": 21.093507300403854,
+              "width": 8.125502815768302,
+              "height": 1.1183597390493942,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "4ac61f6e0fed231e",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 2486,
+            "original_height": 3219,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 70.19308125502816,
+              "y": 21.093507300403854,
+              "width": 8.125502815768302,
+              "height": 1.1183597390493942,
+              "rotation": 0,
+              "text": [
+                "1991-02-28"
+              ]
+            }
+          },
+          {
+            "id": "a4f4c84786db7b12",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 2486,
+            "original_height": 3219,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 86.80611423974256,
+              "y": 87.97763280521902,
+              "width": 6.999195494770716,
+              "height": 1.1494252873563218,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "a4f4c84786db7b12",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 2486,
+            "original_height": 3219,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 86.80611423974256,
+              "y": 87.97763280521902,
+              "width": 6.999195494770716,
+              "height": 1.1494252873563218,
+              "rotation": 0,
+              "text": [
+                "258.05"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "xkbf0026",
+      "pages": [
+        "/data/local-files/?d=pages/xkbf0026/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "662219144ef62319",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1684,
+            "original_height": 2142,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 75.95011876484561,
+              "y": 18.81419234360411,
+              "width": 4.334916864608076,
+              "height": 0.8870214752567693,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "662219144ef62319",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1684,
+            "original_height": 2142,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 75.95011876484561,
+              "y": 18.81419234360411,
+              "width": 4.334916864608076,
+              "height": 0.8870214752567693,
+              "rotation": 0,
+              "text": [
+                "4066"
+              ]
+            }
+          },
+          {
+            "id": "a8000950c5580144",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1684,
+            "original_height": 2142,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 83.3729216152019,
+              "y": 70.54154995331466,
+              "width": 8.551068883610451,
+              "height": 1.0737628384687208,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "a8000950c5580144",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1684,
+            "original_height": 2142,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 83.3729216152019,
+              "y": 70.54154995331466,
+              "width": 8.551068883610451,
+              "height": 1.0737628384687208,
+              "rotation": 0,
+              "text": [
+                "1532.45"
+              ]
+            }
+          },
+          {
+            "id": "d1dbd3388a85ac42",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1684,
+            "original_height": 2142,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 83.3729216152019,
+              "y": 70.54154995331466,
+              "width": 8.551068883610451,
+              "height": 1.0737628384687208,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "d1dbd3388a85ac42",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1684,
+            "original_height": 2142,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 83.3729216152019,
+              "y": 70.54154995331466,
+              "width": 8.551068883610451,
+              "height": 1.0737628384687208,
+              "rotation": 0,
+              "text": [
+                "1532.45"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "fqxk0189",
+      "pages": [
+        "/data/local-files/?d=pages/fqxk0189/page_1.png",
+        "/data/local-files/?d=pages/fqxk0189/page_2.png",
+        "/data/local-files/?d=pages/fqxk0189/page_3.png",
+        "/data/local-files/?d=pages/fqxk0189/page_4.png",
+        "/data/local-files/?d=pages/fqxk0189/page_5.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "ba8b7eb65862b0c0",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1663,
+            "original_height": 2345,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 52.916416115454,
+              "y": 7.4200426439232405,
+              "width": 5.772699939867709,
+              "height": 0.767590618336887,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "ba8b7eb65862b0c0",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1663,
+            "original_height": 2345,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 52.916416115454,
+              "y": 7.4200426439232405,
+              "width": 5.772699939867709,
+              "height": 0.767590618336887,
+              "rotation": 0,
+              "text": [
+                "ATT/0170"
+              ]
+            }
+          },
+          {
+            "id": "555ab061b61f165e",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1663,
+            "original_height": 2345,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 43.3553818400481,
+              "y": 64.4776119402985,
+              "width": 2.7660853878532774,
+              "height": 0.7249466950959488,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "555ab061b61f165e",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1663,
+            "original_height": 2345,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 43.3553818400481,
+              "y": 64.4776119402985,
+              "width": 2.7660853878532774,
+              "height": 0.7249466950959488,
+              "rotation": 0,
+              "text": [
+                "0.00"
+              ]
+            }
+          },
+          {
+            "id": "58c3214f0d407925",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1663,
+            "original_height": 2345,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 53.03668069753458,
+              "y": 9.722814498933902,
+              "width": 7.155742633794348,
+              "height": 0.8102345415778252,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "58c3214f0d407925",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1663,
+            "original_height": 2345,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 53.03668069753458,
+              "y": 9.722814498933902,
+              "width": 7.155742633794348,
+              "height": 0.8102345415778252,
+              "rotation": 0,
+              "text": [
+                "2000-10-04"
+              ]
+            }
+          },
+          {
+            "id": "834cf5162baa19d4",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1663,
+            "original_height": 2345,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 46.90318701142513,
+              "y": 53.94456289978678,
+              "width": 5.772699939867709,
+              "height": 0.7249466950959488,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "834cf5162baa19d4",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1663,
+            "original_height": 2345,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 46.90318701142513,
+              "y": 53.94456289978678,
+              "width": 5.772699939867709,
+              "height": 0.7249466950959488,
+              "rotation": 0,
+              "text": [
+                "11864.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "lfdl0024",
+      "pages": [
+        "/data/local-files/?d=pages/lfdl0024/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "58f6c2487e31665c",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2112,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 77.95508274231679,
+              "y": 19.507575757575758,
+              "width": 4.078014184397163,
+              "height": 1.0416666666666667,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "58f6c2487e31665c",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2112,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 77.95508274231679,
+              "y": 19.507575757575758,
+              "width": 4.078014184397163,
+              "height": 1.0416666666666667,
+              "rotation": 0,
+              "text": [
+                "04074"
+              ]
+            }
+          },
+          {
+            "id": "aaca35cc8ee1868e",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2112,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 72.63593380614657,
+              "y": 85.89015151515152,
+              "width": 8.037825059101655,
+              "height": 1.4678030303030303,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "aaca35cc8ee1868e",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2112,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 72.63593380614657,
+              "y": 85.89015151515152,
+              "width": 8.037825059101655,
+              "height": 1.4678030303030303,
+              "rotation": 0,
+              "text": [
+                "7990.00"
+              ]
+            }
+          },
+          {
+            "id": "bb5da1f8db2b86da",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2112,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 75.47281323877068,
+              "y": 45.833333333333336,
+              "width": 5.791962174940898,
+              "height": 1.183712121212121,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "bb5da1f8db2b86da",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2112,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 75.47281323877068,
+              "y": 45.833333333333336,
+              "width": 5.791962174940898,
+              "height": 1.183712121212121,
+              "rotation": 0,
+              "text": [
+                "7990.00"
+              ]
+            }
+          },
+          {
+            "id": "8a1f5bf46e4fa53e",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2112,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 73.28605200945627,
+              "y": 22.206439393939394,
+              "width": 11.465721040189125,
+              "height": 1.231060606060606,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "8a1f5bf46e4fa53e",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2112,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 73.28605200945627,
+              "y": 22.206439393939394,
+              "width": 11.465721040189125,
+              "height": 1.231060606060606,
+              "rotation": 0,
+              "text": [
+                "1999-10-31"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "pplj0110",
+      "pages": [
+        "/data/local-files/?d=pages/pplj0110/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "96c78b6cda3620d9",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2217,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 80.24618991793669,
+              "y": 12.855209742895806,
+              "width": 8.675263774912075,
+              "height": 0.9472259810554804,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "96c78b6cda3620d9",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2217,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 80.24618991793669,
+              "y": 12.855209742895806,
+              "width": 8.675263774912075,
+              "height": 0.9472259810554804,
+              "rotation": 0,
+              "text": [
+                "1989-02-27"
+              ]
+            }
+          },
+          {
+            "id": "c04027023a6fc82b",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2217,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 80.24618991793669,
+              "y": 11.366711772665765,
+              "width": 7.209847596717467,
+              "height": 0.9923319801533604,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "c04027023a6fc82b",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2217,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 80.24618991793669,
+              "y": 11.366711772665765,
+              "width": 7.209847596717467,
+              "height": 0.9923319801533604,
+              "rotation": 0,
+              "text": [
+                "17891114"
+              ]
+            }
+          },
+          {
+            "id": "2d30663e3977516c",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2217,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 76.37749120750293,
+              "y": 63.148398737032025,
+              "width": 15.123094958968347,
+              "height": 3.0672079386558413,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "2d30663e3977516c",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2217,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 76.37749120750293,
+              "y": 63.148398737032025,
+              "width": 15.123094958968347,
+              "height": 3.0672079386558413,
+              "rotation": 0,
+              "text": [
+                "75000.00"
+              ]
+            }
+          },
+          {
+            "id": "c2d17f0819415b60",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2217,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 76.37749120750293,
+              "y": 63.148398737032025,
+              "width": 15.123094958968347,
+              "height": 3.0672079386558413,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "c2d17f0819415b60",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1706,
+            "original_height": 2217,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 76.37749120750293,
+              "y": 63.148398737032025,
+              "width": 15.123094958968347,
+              "height": 3.0672079386558413,
+              "rotation": 0,
+              "text": [
+                "75000.00"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "rzfp0026",
+      "pages": [
+        "/data/local-files/?d=pages/rzfp0026/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "9109eed0e6befcf0",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1713,
+            "original_height": 2182,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 42.61529480443666,
+              "y": 31.53070577451879,
+              "width": 7.41389375364857,
+              "height": 1.0540788267644363,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "9109eed0e6befcf0",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1713,
+            "original_height": 2182,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 42.61529480443666,
+              "y": 31.53070577451879,
+              "width": 7.41389375364857,
+              "height": 1.0540788267644363,
+              "rotation": 0,
+              "text": [
+                "004-99-01"
+              ]
+            }
+          },
+          {
+            "id": "3ddd16518478ea0e",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1713,
+            "original_height": 2182,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 42.61529480443666,
+              "y": 42.25481209899175,
+              "width": 8.056042031523642,
+              "height": 1.3290559120073326,
+              "rotation": 0,
+              "rectanglelabels": [
+                "amount_due"
+              ]
+            }
+          },
+          {
+            "id": "3ddd16518478ea0e",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1713,
+            "original_height": 2182,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 42.61529480443666,
+              "y": 42.25481209899175,
+              "width": 8.056042031523642,
+              "height": 1.3290559120073326,
+              "rotation": 0,
+              "text": [
+                "13000.00"
+              ]
+            }
+          },
+          {
+            "id": "d1df7d1bb563dcaa",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1713,
+            "original_height": 2182,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 42.61529480443666,
+              "y": 42.25481209899175,
+              "width": 8.056042031523642,
+              "height": 1.3290559120073326,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "d1df7d1bb563dcaa",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1713,
+            "original_height": 2182,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 42.61529480443666,
+              "y": 42.25481209899175,
+              "width": 8.056042031523642,
+              "height": 1.3290559120073326,
+              "rotation": 0,
+              "text": [
+                "13000.00"
+              ]
+            }
+          },
+          {
+            "id": "34c48804fac3ff99",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1713,
+            "original_height": 2182,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 42.556917688266196,
+              "y": 34.46379468377635,
+              "width": 5.720957384705196,
+              "height": 1.3290559120073326,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "34c48804fac3ff99",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1713,
+            "original_height": 2182,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 42.556917688266196,
+              "y": 34.46379468377635,
+              "width": 5.720957384705196,
+              "height": 1.3290559120073326,
+              "rotation": 0,
+              "text": [
+                "1999-05-01"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "data": {
+      "document_id": "krbj0062",
+      "pages": [
+        "/data/local-files/?d=pages/krbj0062/page_1.png"
+      ]
+    },
+    "predictions": [
+      {
+        "model_version": "final",
+        "result": [
+          {
+            "id": "17e362b492e9b6a4",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 64.71631205673759,
+              "y": 43.56347438752784,
+              "width": 3.6643026004728134,
+              "height": 0.8463251670378619,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_number"
+              ]
+            }
+          },
+          {
+            "id": "17e362b492e9b6a4",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 64.71631205673759,
+              "y": 43.56347438752784,
+              "width": 3.6643026004728134,
+              "height": 0.8463251670378619,
+              "rotation": 0,
+              "text": [
+                "95116"
+              ]
+            }
+          },
+          {
+            "id": "0f80f9372d9ce4ba",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 73.22695035460993,
+              "y": 43.60801781737194,
+              "width": 6.796690307328605,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "rectanglelabels": [
+                "due_date"
+              ]
+            }
+          },
+          {
+            "id": "0f80f9372d9ce4ba",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 73.22695035460993,
+              "y": 43.60801781737194,
+              "width": 6.796690307328605,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "text": [
+                "1996-03-31"
+              ]
+            }
+          },
+          {
+            "id": "a29a35ca1b5deab3",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 77.60047281323877,
+              "y": 86.19153674832963,
+              "width": 2.541371158392435,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_tax"
+              ]
+            }
+          },
+          {
+            "id": "a29a35ca1b5deab3",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 77.60047281323877,
+              "y": 86.19153674832963,
+              "width": 2.541371158392435,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "text": [
+                "0.00"
+              ]
+            }
+          },
+          {
+            "id": "d45e640a5d818440",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 74.94089834515367,
+              "y": 90.20044543429844,
+              "width": 5.200945626477542,
+              "height": 0.9799554565701559,
+              "rotation": 0,
+              "rectanglelabels": [
+                "total_amount"
+              ]
+            }
+          },
+          {
+            "id": "d45e640a5d818440",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 74.94089834515367,
+              "y": 90.20044543429844,
+              "width": 5.200945626477542,
+              "height": 0.9799554565701559,
+              "rotation": 0,
+              "text": [
+                "8075.00"
+              ]
+            }
+          },
+          {
+            "id": "8b63eed27d128a0a",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "field",
+            "type": "rectanglelabels",
+            "value": {
+              "x": 54.07801418439716,
+              "y": 43.474387527839646,
+              "width": 6.73758865248227,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "rectanglelabels": [
+                "invoice_date"
+              ]
+            }
+          },
+          {
+            "id": "8b63eed27d128a0a",
+            "to_name": "scan",
+            "item_index": 0,
+            "original_width": 1692,
+            "original_height": 2245,
+            "from_name": "value",
+            "type": "textarea",
+            "value": {
+              "x": 54.07801418439716,
+              "y": 43.474387527839646,
+              "width": 6.73758865248227,
+              "height": 0.89086859688196,
+              "rotation": 0,
+              "text": [
+                "1996-01-03"
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+]
