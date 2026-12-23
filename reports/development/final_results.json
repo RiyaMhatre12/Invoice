@@ -1,0 +1,167 @@
+{
+  "split": "development",
+  "system": "final",
+  "run": {
+    "run_id": "20261223T052542Z",
+    "system": "final",
+    "version": "rules-0.1 (untuned: written before any development run)",
+    "split": "development",
+    "frozen_commit": null,
+    "documents": 200,
+    "failed": 0,
+    "ocr_seconds": 283.3,
+    "files_sha256": {
+      "extractions.jsonl": "c7a16ba3f8babd317ec41b8be30684914cd1fd41390248b872172f6c562f1db2",
+      "proposals.jsonl": "958516e59a3dec32fc2b1f17cc434d46a9e850b586207ef064c85c518472a24f"
+    }
+  },
+  "attempted": 200,
+  "failed": 0,
+  "scored": 200,
+  "overall_micro": {
+    "correct": 332,
+    "incorrect": 116,
+    "missed": 269,
+    "spurious": 98,
+    "unknown": 21,
+    "true_absent": 564,
+    "precision": 0.608058608058608,
+    "recall": 0.4630404463040446,
+    "f1": 0.5257323832145684,
+    "normalized_value_accuracy": 0.4630404463040446,
+    "value_and_location": {
+      "correct": 223,
+      "precision": 0.4084249084249084,
+      "recall": 0.3110181311018131,
+      "f1": 0.35312747426761676
+    }
+  },
+  "per_field": {
+    "invoice_number": {
+      "correct": 109,
+      "incorrect": 50,
+      "missed": 34,
+      "spurious": 2,
+      "unknown": 1,
+      "true_absent": 4,
+      "precision": 0.6770186335403726,
+      "recall": 0.5647668393782384,
+      "f1": 0.615819209039548,
+      "normalized_value_accuracy": 0.5647668393782384,
+      "value_and_location": {
+        "correct": 70,
+        "precision": 0.43478260869565216,
+        "recall": 0.3626943005181347,
+        "f1": 0.39548022598870053
+      }
+    },
+    "purchase_order_number": {
+      "correct": 13,
+      "incorrect": 20,
+      "missed": 15,
+      "spurious": 44,
+      "unknown": 7,
+      "true_absent": 101,
+      "precision": 0.16883116883116883,
+      "recall": 0.2708333333333333,
+      "f1": 0.208,
+      "normalized_value_accuracy": 0.2708333333333333,
+      "value_and_location": {
+        "correct": 9,
+        "precision": 0.11688311688311688,
+        "recall": 0.1875,
+        "f1": 0.14400000000000002
+      }
+    },
+    "invoice_date": {
+      "correct": 99,
+      "incorrect": 16,
+      "missed": 79,
+      "spurious": 3,
+      "unknown": 0,
+      "true_absent": 3,
+      "precision": 0.8389830508474576,
+      "recall": 0.5103092783505154,
+      "f1": 0.6346153846153846,
+      "normalized_value_accuracy": 0.5103092783505154,
+      "value_and_location": {
+        "correct": 73,
+        "precision": 0.6186440677966102,
+        "recall": 0.37628865979381443,
+        "f1": 0.46794871794871795
+      }
+    },
+    "due_date": {
+      "correct": 8,
+      "incorrect": 4,
+      "missed": 19,
+      "spurious": 2,
+      "unknown": 0,
+      "true_absent": 167,
+      "precision": 0.5714285714285714,
+      "recall": 0.25806451612903225,
+      "f1": 0.35555555555555557,
+      "normalized_value_accuracy": 0.25806451612903225,
+      "value_and_location": {
+        "correct": 7,
+        "precision": 0.5,
+        "recall": 0.22580645161290322,
+        "f1": 0.3111111111111111
+      }
+    },
+    "amount_due": {
+      "correct": 37,
+      "incorrect": 9,
+      "missed": 36,
+      "spurious": 7,
+      "unknown": 5,
+      "true_absent": 106,
+      "precision": 0.6981132075471698,
+      "recall": 0.45121951219512196,
+      "f1": 0.548148148148148,
+      "normalized_value_accuracy": 0.45121951219512196,
+      "value_and_location": {
+        "correct": 28,
+        "precision": 0.5283018867924528,
+        "recall": 0.34146341463414637,
+        "f1": 0.41481481481481486
+      }
+    },
+    "total_tax": {
+      "correct": 9,
+      "incorrect": 4,
+      "missed": 29,
+      "spurious": 12,
+      "unknown": 2,
+      "true_absent": 144,
+      "precision": 0.36,
+      "recall": 0.21428571428571427,
+      "f1": 0.26865671641791045,
+      "normalized_value_accuracy": 0.21428571428571427,
+      "value_and_location": {
+        "correct": 6,
+        "precision": 0.24,
+        "recall": 0.14285714285714285,
+        "f1": 0.1791044776119403
+      }
+    },
+    "total_amount": {
+      "correct": 57,
+      "incorrect": 13,
+      "missed": 57,
+      "spurious": 28,
+      "unknown": 6,
+      "true_absent": 39,
+      "precision": 0.5816326530612245,
+      "recall": 0.44881889763779526,
+      "f1": 0.5066666666666667,
+      "normalized_value_accuracy": 0.44881889763779526,
+      "value_and_location": {
+        "correct": 30,
+        "precision": 0.30612244897959184,
+        "recall": 0.23622047244094488,
+        "f1": 0.26666666666666666
+      }
+    }
+  }
+}

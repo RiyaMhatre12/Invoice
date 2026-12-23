@@ -12,3 +12,4 @@ Record only what really happened. Add a section per working day.
 - Time spent (yours): _fill in_
 - Next: download PDFs, freeze split, run the baseline.
 - Split created (200/150). No groups at the 10-bit threshold. Opened the 4 closest pairs (15-17 bits): all different invoices.
+- 23 Dec: development run. Baseline F1 0.384; rules-0.1 F1 0.526. Recall up, precision down. Purchase order got worse (0.26 to 0.21).

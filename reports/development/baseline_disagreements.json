@@ -1,0 +1,5302 @@
+[
+  {
+    "id": "fflb0108",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "2289186",
+    "reference": [
+      "2289186"
+    ]
+  },
+  {
+    "id": "fflb0108",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "12888"
+    ]
+  },
+  {
+    "id": "fflb0108",
+    "field": "invoice_date",
+    "outcome": "correct",
+    "predicted": "1989-03-31",
+    "reference": [
+      "1989-03-31"
+    ]
+  },
+  {
+    "id": "fflb0108",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "5450.00"
+    ]
+  },
+  {
+    "id": "ffpm0094",
+    "field": "invoice_date",
+    "outcome": "spurious",
+    "predicted": "1999-10-17",
+    "reference": []
+  },
+  {
+    "id": "ffpm0094",
+    "field": "total_tax",
+    "outcome": "spurious",
+    "predicted": "11.05",
+    "reference": []
+  },
+  {
+    "id": "ffpm0094",
+    "field": "total_amount",
+    "outcome": "correct",
+    "predicted": "1533.54",
+    "reference": [
+      "1533.54"
+    ]
+  },
+  {
+    "id": "ffyb0108",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "9052648"
+    ]
+  },
+  {
+    "id": "ffyb0108",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "351B"
+    ]
+  },
+  {
+    "id": "ffyb0108",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1989-06-01"
+    ]
+  },
+  {
+    "id": "fgwd0023",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "6316",
+    "reference": [
+      "6316"
+    ]
+  },
+  {
+    "id": "fgwd0023",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1997-02-01"
+    ]
+  },
+  {
+    "id": "fgwd0023",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "3000.00"
+    ]
+  },
+  {
+    "id": "fhfy0085",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1999-01-08"
+    ]
+  },
+  {
+    "id": "fhfy0085",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "00"
+    ]
+  },
+  {
+    "id": "fhfy0085",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "75000.00"
+    ]
+  },
+  {
+    "id": "fhhh0144",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "808448",
+    "reference": [
+      "808448"
+    ]
+  },
+  {
+    "id": "fhhh0144",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1984-08-10"
+    ]
+  },
+  {
+    "id": "fhhh0144",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1984-08-20"
+    ]
+  },
+  {
+    "id": "fhhh0144",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1250.00"
+    ]
+  },
+  {
+    "id": "fhkc0141",
+    "field": "purchase_order_number",
+    "outcome": "correct",
+    "predicted": "M11794",
+    "reference": [
+      "M11794"
+    ]
+  },
+  {
+    "id": "fhkc0141",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1990-05-31"
+    ]
+  },
+  {
+    "id": "fklk0189",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "MFC/034"
+    ]
+  },
+  {
+    "id": "fklk0189",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2000-07-25"
+    ]
+  },
+  {
+    "id": "fklk0189",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "62000.00"
+    ]
+  },
+  {
+    "id": "fkwb0046",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "016756847"
+    ]
+  },
+  {
+    "id": "fkwb0046",
+    "field": "purchase_order_number",
+    "outcome": "incorrect",
+    "predicted": "904",
+    "reference": [
+      "951279165"
+    ]
+  },
+  {
+    "id": "fkwb0046",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1988-05-12"
+    ]
+  },
+  {
+    "id": "fkwb0046",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "32.37"
+    ]
+  },
+  {
+    "id": "fkwb0046",
+    "field": "total_amount",
+    "outcome": "incorrect",
+    "predicted": "539.57",
+    "reference": [
+      "571.94"
+    ]
+  },
+  {
+    "id": "fmcw0012",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "CO-06"
+    ]
+  },
+  {
+    "id": "fmcw0012",
+    "field": "total_amount",
+    "outcome": "correct",
+    "predicted": "750.00",
+    "reference": [
+      "750.00"
+    ]
+  },
+  {
+    "id": "fmjb0108",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "30052"
+    ]
+  },
+  {
+    "id": "fmjb0108",
+    "field": "invoice_date",
+    "outcome": "correct",
+    "predicted": "1990-04-20",
+    "reference": [
+      "1990-04-20"
+    ]
+  },
+  {
+    "id": "fmjb0108",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "3722.27"
+    ]
+  },
+  {
+    "id": "fpym0047",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "831994",
+    "reference": [
+      "951695"
+    ]
+  },
+  {
+    "id": "fpym0047",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1997-11-03"
+    ]
+  },
+  {
+    "id": "fpym0047",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "17.22"
+    ]
+  },
+  {
+    "id": "fpym0047",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "316.77"
+    ]
+  },
+  {
+    "id": "fqcm0034",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "088916007"
+    ]
+  },
+  {
+    "id": "fqcm0034",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "NONE"
+    ]
+  },
+  {
+    "id": "fqcm0034",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1989-08-28"
+    ]
+  },
+  {
+    "id": "fqcm0034",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1000T"
+    ]
+  },
+  {
+    "id": "fqxk0189",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "ATT/0170"
+    ]
+  },
+  {
+    "id": "fqxk0189",
+    "field": "invoice_date",
+    "outcome": "incorrect",
+    "predicted": "2000-04-20",
+    "reference": [
+      "2000-10-04"
+    ]
+  },
+  {
+    "id": "fqxk0189",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "60000.00"
+    ]
+  },
+  {
+    "id": "frkk0024",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "03949",
+    "reference": [
+      "03949"
+    ]
+  },
+  {
+    "id": "frkk0024",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1999-08-31"
+    ]
+  },
+  {
+    "id": "frkk0024",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "7990.00"
+    ]
+  },
+  {
+    "id": "frvp0060",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "5549904",
+    "reference": [
+      "3040004"
+    ]
+  },
+  {
+    "id": "frvp0060",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1993-04-15"
+    ]
+  },
+  {
+    "id": "frvp0060",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "8333.35"
+    ]
+  },
+  {
+    "id": "fspb0030",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "329814",
+    "reference": [
+      "329S1"
+    ]
+  },
+  {
+    "id": "fspb0030",
+    "field": "purchase_order_number",
+    "outcome": "incorrect",
+    "predicted": "343",
+    "reference": [
+      "354/1302-5200"
+    ]
+  },
+  {
+    "id": "fspb0030",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1983-11-28"
+    ]
+  },
+  {
+    "id": "fspb0030",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "565.31"
+    ]
+  },
+  {
+    "id": "fspb0030",
+    "field": "total_tax",
+    "outcome": "correct",
+    "predicted": "21.08",
+    "reference": [
+      "21.08"
+    ]
+  },
+  {
+    "id": "fsyl0189",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "8100005268"
+    ]
+  },
+  {
+    "id": "fsyl0189",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2002-12-12"
+    ]
+  },
+  {
+    "id": "fsyl0189",
+    "field": "total_amount",
+    "outcome": "correct",
+    "predicted": "45715.00",
+    "reference": [
+      "45715.00"
+    ]
+  },
+  {
+    "id": "fsyx0071",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "132751"
+    ]
+  },
+  {
+    "id": "fsyx0071",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1986-04-09"
+    ]
+  },
+  {
+    "id": "fsyx0071",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "822.17"
+    ]
+  },
+  {
+    "id": "fxnb0017",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "PM1002"
+    ]
+  },
+  {
+    "id": "fxnb0017",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1997-08-21"
+    ]
+  },
+  {
+    "id": "fxnb0017",
+    "field": "total_amount",
+    "outcome": "correct",
+    "predicted": "2035.00",
+    "reference": [
+      "2035.00"
+    ]
+  },
+  {
+    "id": "fxpy0060",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "O275549",
+    "reference": [
+      "025549"
+    ]
+  },
+  {
+    "id": "fxpy0060",
+    "field": "invoice_date",
+    "outcome": "incorrect",
+    "predicted": "1992-05-01",
+    "reference": [
+      "1993-05-01"
+    ]
+  },
+  {
+    "id": "fxpy0060",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "fxpy0060",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2083.33"
+    ]
+  },
+  {
+    "id": "fybn0018",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "N-32-0386"
+    ]
+  },
+  {
+    "id": "fybn0018",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "FEB1203"
+    ]
+  },
+  {
+    "id": "fybn0018",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "FEB2203"
+    ]
+  },
+  {
+    "id": "fydc0210",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "84/11"
+    ]
+  },
+  {
+    "id": "fydc0210",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "RDL/05333/A"
+    ]
+  },
+  {
+    "id": "fydc0210",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1984-04-13"
+    ]
+  },
+  {
+    "id": "fydc0210",
+    "field": "total_amount",
+    "outcome": "correct",
+    "predicted": "859.76",
+    "reference": [
+      "859.76"
+    ]
+  },
+  {
+    "id": "fzdw0051",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "72010",
+    "reference": [
+      "72010"
+    ]
+  },
+  {
+    "id": "fzdw0051",
+    "field": "purchase_order_number",
+    "outcome": "incorrect",
+    "predicted": "83A15",
+    "reference": [
+      "88015/1312-5201"
+    ]
+  },
+  {
+    "id": "fzdw0051",
+    "field": "total_amount",
+    "outcome": "incorrect",
+    "predicted": "2396.00",
+    "reference": [
+      "3154.00"
+    ]
+  },
+  {
+    "id": "fzkj0025",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "100014",
+    "reference": [
+      "100014"
+    ]
+  },
+  {
+    "id": "fzkj0025",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "186.00"
+    ]
+  },
+  {
+    "id": "fzng0129",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "166C"
+    ]
+  },
+  {
+    "id": "fzng0129",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1982-09-24"
+    ]
+  },
+  {
+    "id": "fzng0129",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1610.00"
+    ]
+  },
+  {
+    "id": "gfnk0010",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "354B"
+    ]
+  },
+  {
+    "id": "gfnk0010",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1984-06-15"
+    ]
+  },
+  {
+    "id": "gfnk0010",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2050.00"
+    ]
+  },
+  {
+    "id": "ggbh0038",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "283.75"
+    ]
+  },
+  {
+    "id": "ggbh0038",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "ggbh0038",
+    "field": "total_amount",
+    "outcome": "spurious",
+    "predicted": "283.75",
+    "reference": []
+  },
+  {
+    "id": "ghwm0010",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "0001021271",
+    "reference": [
+      "0001021271"
+    ]
+  },
+  {
+    "id": "ghwm0010",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "7308.00"
+    ]
+  },
+  {
+    "id": "ghyx0215",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "988-86",
+    "reference": [
+      "988-86"
+    ]
+  },
+  {
+    "id": "ghyx0215",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1986-02-18"
+    ]
+  },
+  {
+    "id": "ghyx0215",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "3724.58"
+    ]
+  },
+  {
+    "id": "glfm0045",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "230.00"
+    ]
+  },
+  {
+    "id": "glfm0045",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "glyg0129",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "1550-1",
+    "reference": [
+      "1550-1"
+    ]
+  },
+  {
+    "id": "glyg0129",
+    "field": "purchase_order_number",
+    "outcome": "correct",
+    "predicted": "354C",
+    "reference": [
+      "354C"
+    ]
+  },
+  {
+    "id": "glyg0129",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1983-11-17"
+    ]
+  },
+  {
+    "id": "gmdy0036",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "136566",
+    "reference": [
+      "136566"
+    ]
+  },
+  {
+    "id": "gmdy0036",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "92.00"
+    ]
+  },
+  {
+    "id": "gmfh0118",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "330528"
+    ]
+  },
+  {
+    "id": "gmfh0118",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "10"
+    ]
+  },
+  {
+    "id": "gmfh0118",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1993-04-12"
+    ]
+  },
+  {
+    "id": "gmfh0118",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2851.75"
+    ]
+  },
+  {
+    "id": "gnfb0105",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "00444",
+    "reference": [
+      "00444"
+    ]
+  },
+  {
+    "id": "gnfb0105",
+    "field": "invoice_date",
+    "outcome": "correct",
+    "predicted": "1988-06-16",
+    "reference": [
+      "1988-06-16"
+    ]
+  },
+  {
+    "id": "gnfb0105",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1988-07-04"
+    ]
+  },
+  {
+    "id": "gnfk0009",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "12410"
+    ]
+  },
+  {
+    "id": "gnfk0009",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1998-04-29"
+    ]
+  },
+  {
+    "id": "gnfk0009",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "78.75"
+    ]
+  },
+  {
+    "id": "gnjh0042",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "H4625600"
+    ]
+  },
+  {
+    "id": "gnjh0042",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-05-29"
+    ]
+  },
+  {
+    "id": "gnjh0042",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-06-13"
+    ]
+  },
+  {
+    "id": "gnjh0042",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "22.25"
+    ]
+  },
+  {
+    "id": "gqgl0036",
+    "field": "amount_due",
+    "outcome": "correct",
+    "predicted": "1283.09",
+    "reference": [
+      "1283.09"
+    ]
+  },
+  {
+    "id": "gqgl0036",
+    "field": "total_tax",
+    "outcome": "incorrect",
+    "predicted": "7.62",
+    "reference": [
+      "59.36"
+    ]
+  },
+  {
+    "id": "gqpk0010",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "716033REV"
+    ]
+  },
+  {
+    "id": "gqpk0010",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "329H"
+    ]
+  },
+  {
+    "id": "gqpk0010",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1987-10-23"
+    ]
+  },
+  {
+    "id": "gxgm0045",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "919466",
+    "reference": [
+      "81966"
+    ]
+  },
+  {
+    "id": "gxgm0045",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-06-21"
+    ]
+  },
+  {
+    "id": "gxgm0045",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "12775.00"
+    ]
+  },
+  {
+    "id": "gxlh0027",
+    "field": "purchase_order_number",
+    "outcome": "incorrect",
+    "predicted": "1301-3201",
+    "reference": [
+      "1301-5201"
+    ]
+  },
+  {
+    "id": "gxlh0027",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "107.88"
+    ]
+  },
+  {
+    "id": "gxlh0027",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1905.88"
+    ]
+  },
+  {
+    "id": "hfhv0061",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "98020228"
+    ]
+  },
+  {
+    "id": "hfhv0061",
+    "field": "due_date",
+    "outcome": "incorrect",
+    "predicted": "1998-03-14",
+    "reference": [
+      "1998-03-11"
+    ]
+  },
+  {
+    "id": "hfhv0061",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1120"
+    ]
+  },
+  {
+    "id": "hfhv0061",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "14144"
+    ]
+  },
+  {
+    "id": "hgcf0145",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "00054758"
+    ]
+  },
+  {
+    "id": "hgcf0145",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "6134"
+    ]
+  },
+  {
+    "id": "hgcf0145",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1993-01-25"
+    ]
+  },
+  {
+    "id": "hgcf0145",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "00"
+    ]
+  },
+  {
+    "id": "hgcf0145",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "350.00"
+    ]
+  },
+  {
+    "id": "hhcl0146",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "19104106IA"
+    ]
+  },
+  {
+    "id": "hhcl0146",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1996-10-31"
+    ]
+  },
+  {
+    "id": "hhcl0146",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "96.18"
+    ]
+  },
+  {
+    "id": "hjbl0010",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "2189117",
+    "reference": [
+      "2189117"
+    ]
+  },
+  {
+    "id": "hjbl0010",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "5000.00"
+    ]
+  },
+  {
+    "id": "hjfp0094",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "PR01-005651"
+    ]
+  },
+  {
+    "id": "hjfp0094",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "JAN0400"
+    ]
+  },
+  {
+    "id": "hjfp0094",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "JAN2400"
+    ]
+  },
+  {
+    "id": "hjfp0094",
+    "field": "total_amount",
+    "outcome": "correct",
+    "predicted": "31000.00",
+    "reference": [
+      "31000.00"
+    ]
+  },
+  {
+    "id": "hkcx0047",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "210770",
+    "reference": [
+      "210770"
+    ]
+  },
+  {
+    "id": "hkcx0047",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "33180"
+    ]
+  },
+  {
+    "id": "hkcx0047",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "3125.00"
+    ]
+  },
+  {
+    "id": "hkcx0047",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "3125.00"
+    ]
+  },
+  {
+    "id": "hlff0097",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "005241"
+    ]
+  },
+  {
+    "id": "hlff0097",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "11500.00"
+    ]
+  },
+  {
+    "id": "hmfk0009",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1998-02-26",
+      "12315"
+    ]
+  },
+  {
+    "id": "hmfk0009",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "200.00"
+    ]
+  },
+  {
+    "id": "hngg0037",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "60811196",
+    "reference": [
+      "G081119G"
+    ]
+  },
+  {
+    "id": "hngg0037",
+    "field": "invoice_date",
+    "outcome": "correct",
+    "predicted": "1991-05-22",
+    "reference": [
+      "1991-05-22"
+    ]
+  },
+  {
+    "id": "hngg0037",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "47.50"
+    ]
+  },
+  {
+    "id": "hpfh0022",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "OTM-138"
+    ]
+  },
+  {
+    "id": "hpfh0022",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1995-08-04"
+    ]
+  },
+  {
+    "id": "hpfh0022",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "8000.00"
+    ]
+  },
+  {
+    "id": "hpnj0035",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "3807"
+    ]
+  },
+  {
+    "id": "hpnj0035",
+    "field": "invoice_date",
+    "outcome": "correct",
+    "predicted": "1984-07-25",
+    "reference": [
+      "1984-07-25"
+    ]
+  },
+  {
+    "id": "hpnj0035",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "27.27"
+    ]
+  },
+  {
+    "id": "hpnj0035",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "656.77"
+    ]
+  },
+  {
+    "id": "hppv0002",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "ARC0003317"
+    ]
+  },
+  {
+    "id": "hppv0002",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1994-02-14"
+    ]
+  },
+  {
+    "id": "hppv0002",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1200.00"
+    ]
+  },
+  {
+    "id": "hqnv0040",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "L6590975"
+    ]
+  },
+  {
+    "id": "hqnv0040",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-10-01"
+    ]
+  },
+  {
+    "id": "hqnv0040",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-10-16"
+    ]
+  },
+  {
+    "id": "hqnv0040",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "13.00"
+    ]
+  },
+  {
+    "id": "hqpg0039",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "10675-4683",
+    "reference": [
+      "10075-4083"
+    ]
+  },
+  {
+    "id": "hqpg0039",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "507.00"
+    ]
+  },
+  {
+    "id": "hqvf0145",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2022.96"
+    ]
+  },
+  {
+    "id": "hqvf0145",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "hryb0108",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "860858"
+    ]
+  },
+  {
+    "id": "hryb0108",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1987-06-03"
+    ]
+  },
+  {
+    "id": "hryb0108",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "12594.00"
+    ]
+  },
+  {
+    "id": "htwk0010",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "GO3G39",
+    "reference": [
+      "023939"
+    ]
+  },
+  {
+    "id": "htwk0010",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1992-11-30"
+    ]
+  },
+  {
+    "id": "htwk0010",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "htwk0010",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2083.33"
+    ]
+  },
+  {
+    "id": "hzdg0147",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "NO.23782"
+    ]
+  },
+  {
+    "id": "hzdg0147",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1972-01-12"
+    ]
+  },
+  {
+    "id": "hzdg0147",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "6040.60"
+    ]
+  },
+  {
+    "id": "hzpn0004",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "CBH9601"
+    ]
+  },
+  {
+    "id": "hzpn0004",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1996-05-09"
+    ]
+  },
+  {
+    "id": "hzpn0004",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "626464.00"
+    ]
+  },
+  {
+    "id": "jhnk0189",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "ATT/0362"
+    ]
+  },
+  {
+    "id": "jhnk0189",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2000-09-21"
+    ]
+  },
+  {
+    "id": "jhnk0189",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "80000.00"
+    ]
+  },
+  {
+    "id": "jlbh0038",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "24994",
+    "reference": [
+      "24994"
+    ]
+  },
+  {
+    "id": "jlbh0038",
+    "field": "invoice_date",
+    "outcome": "correct",
+    "predicted": "1993-11-29",
+    "reference": [
+      "1993-11-29"
+    ]
+  },
+  {
+    "id": "jlbh0038",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "249.00"
+    ]
+  },
+  {
+    "id": "jlbh0038",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "jlbh0038",
+    "field": "total_amount",
+    "outcome": "spurious",
+    "predicted": "249.00",
+    "reference": []
+  },
+  {
+    "id": "jlld0035",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "342835"
+    ]
+  },
+  {
+    "id": "jlld0035",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-05-01"
+    ]
+  },
+  {
+    "id": "jlld0035",
+    "field": "amount_due",
+    "outcome": "correct",
+    "predicted": "275.00",
+    "reference": [
+      "275.00"
+    ]
+  },
+  {
+    "id": "jlld0035",
+    "field": "total_amount",
+    "outcome": "correct",
+    "predicted": "275.00",
+    "reference": [
+      "275.00"
+    ]
+  },
+  {
+    "id": "jnkn0094",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1999-07-15"
+    ]
+  },
+  {
+    "id": "jnkn0094",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "15800.00"
+    ]
+  },
+  {
+    "id": "jpkf0130",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "07-53-0031"
+    ]
+  },
+  {
+    "id": "jpkf0130",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1982-07-31"
+    ]
+  },
+  {
+    "id": "jpkf0130",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1982-08-15"
+    ]
+  },
+  {
+    "id": "jpkf0130",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "-861850.00"
+    ]
+  },
+  {
+    "id": "jygm0045",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "80717"
+    ]
+  },
+  {
+    "id": "jygm0045",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-02-28"
+    ]
+  },
+  {
+    "id": "jygm0045",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "525.00"
+    ]
+  },
+  {
+    "id": "kgpj0035",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "171200"
+    ]
+  },
+  {
+    "id": "kgpj0035",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1983-02-28"
+    ]
+  },
+  {
+    "id": "kgpj0035",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1316.00"
+    ]
+  },
+  {
+    "id": "kjkv0031",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1996-07-11"
+    ]
+  },
+  {
+    "id": "kjkv0031",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "21965.51"
+    ]
+  },
+  {
+    "id": "klcm0044",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "63843"
+    ]
+  },
+  {
+    "id": "klcm0044",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "86024/1303-5200"
+    ]
+  },
+  {
+    "id": "klcm0044",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1986-04-25"
+    ]
+  },
+  {
+    "id": "klcm0044",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "751.54"
+    ]
+  },
+  {
+    "id": "krbj0062",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "95116"
+    ]
+  },
+  {
+    "id": "krbj0062",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1996-03-31"
+    ]
+  },
+  {
+    "id": "krbj0062",
+    "field": "total_amount",
+    "outcome": "incorrect",
+    "predicted": "0.00",
+    "reference": [
+      "8075.00"
+    ]
+  },
+  {
+    "id": "ksgh0004",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1985-05-20"
+    ]
+  },
+  {
+    "id": "ksgh0004",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "11250.00"
+    ]
+  },
+  {
+    "id": "lfdl0024",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "04074",
+    "reference": [
+      "04074"
+    ]
+  },
+  {
+    "id": "lfdl0024",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1999-10-31"
+    ]
+  },
+  {
+    "id": "lhvm0029",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "74873",
+    "reference": [
+      "76873"
+    ]
+  },
+  {
+    "id": "lhvm0029",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1990-01-18"
+    ]
+  },
+  {
+    "id": "lhvm0029",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "862.92"
+    ]
+  },
+  {
+    "id": "lhvm0029",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "15244.92"
+    ]
+  },
+  {
+    "id": "lhvx0047",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "622891"
+    ]
+  },
+  {
+    "id": "lhvx0047",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-07-01"
+    ]
+  },
+  {
+    "id": "lhvx0047",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1925.00"
+    ]
+  },
+  {
+    "id": "ljbf0145",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "159.84"
+    ]
+  },
+  {
+    "id": "ljbf0145",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "lkxd0060",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2750"
+    ]
+  },
+  {
+    "id": "lkxd0060",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2000-04-10"
+    ]
+  },
+  {
+    "id": "lkxd0060",
+    "field": "total_tax",
+    "outcome": "spurious",
+    "predicted": "0.00",
+    "reference": []
+  },
+  {
+    "id": "lkxd0060",
+    "field": "total_amount",
+    "outcome": "correct",
+    "predicted": "2000.00",
+    "reference": [
+      "2000.00"
+    ]
+  },
+  {
+    "id": "llbh0038",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "4496.68"
+    ]
+  },
+  {
+    "id": "llbh0038",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "lnmx0042",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "02-0372-J"
+    ]
+  },
+  {
+    "id": "lnmx0042",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1992-02-24"
+    ]
+  },
+  {
+    "id": "lnmx0042",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "7820.18"
+    ]
+  },
+  {
+    "id": "lpkh0169",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "120672"
+    ]
+  },
+  {
+    "id": "lpkh0169",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "23647"
+    ]
+  },
+  {
+    "id": "lpkh0169",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2000-03-10"
+    ]
+  },
+  {
+    "id": "lpkh0169",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "11680.00"
+    ]
+  },
+  {
+    "id": "lpkh0169",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "11680.00"
+    ]
+  },
+  {
+    "id": "lqlh0050",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "5-075-57293",
+    "reference": [
+      "5-075-57293"
+    ]
+  },
+  {
+    "id": "lqlh0050",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1985-05-10"
+    ]
+  },
+  {
+    "id": "lqlh0050",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "14.00"
+    ]
+  },
+  {
+    "id": "lqlh0050",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "14.00"
+    ]
+  },
+  {
+    "id": "lrfb0105",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "00450",
+    "reference": [
+      "00450"
+    ]
+  },
+  {
+    "id": "lrfb0105",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1988-07-18"
+    ]
+  },
+  {
+    "id": "lsnk0189",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "ATT/0413"
+    ]
+  },
+  {
+    "id": "lsnk0189",
+    "field": "invoice_date",
+    "outcome": "incorrect",
+    "predicted": "2000-10-20",
+    "reference": [
+      "2000-10-13"
+    ]
+  },
+  {
+    "id": "lsnk0189",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "80000.00"
+    ]
+  },
+  {
+    "id": "lzfw0051",
+    "field": "purchase_order_number",
+    "outcome": "incorrect",
+    "predicted": "87049/41309-5",
+    "reference": [
+      "87019/1309-5201"
+    ]
+  },
+  {
+    "id": "lzfw0051",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2951.64"
+    ]
+  },
+  {
+    "id": "lzfw0051",
+    "field": "total_amount",
+    "outcome": "incorrect",
+    "predicted": "2776.00",
+    "reference": [
+      "2951.64"
+    ]
+  },
+  {
+    "id": "mfmj0110",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1988-01-30"
+    ]
+  },
+  {
+    "id": "mfmj0110",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2800.00"
+    ]
+  },
+  {
+    "id": "mhvm0091",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "97CONF-1"
+    ]
+  },
+  {
+    "id": "mhvm0091",
+    "field": "invoice_date",
+    "outcome": "incorrect",
+    "predicted": "1997-06-12",
+    "reference": [
+      "1997-04-21"
+    ]
+  },
+  {
+    "id": "mmvy0082",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1151"
+    ]
+  },
+  {
+    "id": "mmvy0082",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "SJ02749"
+    ]
+  },
+  {
+    "id": "mmvy0082",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "61000.00"
+    ]
+  },
+  {
+    "id": "mnvc0030",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "22734",
+    "reference": [
+      "22731"
+    ]
+  },
+  {
+    "id": "mnvc0030",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1982-06-30"
+    ]
+  },
+  {
+    "id": "mnvc0030",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "462.66"
+    ]
+  },
+  {
+    "id": "mnvc0030",
+    "field": "total_tax",
+    "outcome": "correct",
+    "predicted": "15.41",
+    "reference": [
+      "15.41"
+    ]
+  },
+  {
+    "id": "mnvc0030",
+    "field": "total_amount",
+    "outcome": "spurious",
+    "predicted": "256.90",
+    "reference": []
+  },
+  {
+    "id": "mpfm0044",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "O949",
+    "reference": [
+      "094914"
+    ]
+  },
+  {
+    "id": "mpfm0044",
+    "field": "invoice_date",
+    "outcome": "incorrect",
+    "predicted": "1987-09-29",
+    "reference": [
+      "1989-09-29"
+    ]
+  },
+  {
+    "id": "mpfm0044",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1989-10-14"
+    ]
+  },
+  {
+    "id": "mpfm0044",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "922.84"
+    ]
+  },
+  {
+    "id": "mpfm0044",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "52.24"
+    ]
+  },
+  {
+    "id": "mpmb0100",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "024-0020"
+    ]
+  },
+  {
+    "id": "mpmb0100",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "N69106-01"
+    ]
+  },
+  {
+    "id": "mpmb0100",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1995-01-24"
+    ]
+  },
+  {
+    "id": "mpmb0100",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "17069.73"
+    ]
+  },
+  {
+    "id": "mqfm0045",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "15350",
+    "reference": [
+      "15350"
+    ]
+  },
+  {
+    "id": "mqfm0045",
+    "field": "invoice_date",
+    "outcome": "correct",
+    "predicted": "1991-11-22",
+    "reference": [
+      "1991-11-22"
+    ]
+  },
+  {
+    "id": "mqfm0045",
+    "field": "amount_due",
+    "outcome": "correct",
+    "predicted": "341.07",
+    "reference": [
+      "341.07"
+    ]
+  },
+  {
+    "id": "mqfm0045",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "mqxp0045",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "831205"
+    ]
+  },
+  {
+    "id": "mqxp0045",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "MAR2585"
+    ]
+  },
+  {
+    "id": "mqxp0045",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "APR0985"
+    ]
+  },
+  {
+    "id": "mqxp0045",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "4558.55"
+    ]
+  },
+  {
+    "id": "mqxp0045",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "4558.55"
+    ]
+  },
+  {
+    "id": "mshn0038",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "5232"
+    ]
+  },
+  {
+    "id": "mshn0038",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1985-10-04"
+    ]
+  },
+  {
+    "id": "mshn0038",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "80200.00"
+    ]
+  },
+  {
+    "id": "mtvb0105",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "00763"
+    ]
+  },
+  {
+    "id": "mtvb0105",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-01-10"
+    ]
+  },
+  {
+    "id": "mtvb0105",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-01-28"
+    ]
+  },
+  {
+    "id": "mtvb0105",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "578850CR"
+    ]
+  },
+  {
+    "id": "mydg0033",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1986-10-30"
+    ]
+  },
+  {
+    "id": "mydg0033",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "169.96"
+    ]
+  },
+  {
+    "id": "myjj0062",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "16033"
+    ]
+  },
+  {
+    "id": "myjj0062",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1996-03-08"
+    ]
+  },
+  {
+    "id": "myjj0062",
+    "field": "total_amount",
+    "outcome": "incorrect",
+    "predicted": "1372.74",
+    "reference": [
+      "1172740.80"
+    ]
+  },
+  {
+    "id": "mzkd0148",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "84057/1302-5100"
+    ]
+  },
+  {
+    "id": "mzkd0148",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1984-11-30"
+    ]
+  },
+  {
+    "id": "mzpy0060",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "2492",
+    "reference": [
+      "024927"
+    ]
+  },
+  {
+    "id": "mzpy0060",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1993-03-01"
+    ]
+  },
+  {
+    "id": "mzpy0060",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "mzpy0060",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2083.33"
+    ]
+  },
+  {
+    "id": "nfvl0010",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "709560"
+    ]
+  },
+  {
+    "id": "nfvl0010",
+    "field": "purchase_order_number",
+    "outcome": "spurious",
+    "predicted": "343D",
+    "reference": []
+  },
+  {
+    "id": "nfvl0010",
+    "field": "invoice_date",
+    "outcome": "correct",
+    "predicted": "1987-03-01",
+    "reference": [
+      "1987-03-01"
+    ]
+  },
+  {
+    "id": "nfvl0010",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1250.00"
+    ]
+  },
+  {
+    "id": "nfwb0046",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "133764746"
+    ]
+  },
+  {
+    "id": "nfwb0046",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "W598492"
+    ]
+  },
+  {
+    "id": "nfwb0046",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1988-01-11"
+    ]
+  },
+  {
+    "id": "nfwb0046",
+    "field": "total_tax",
+    "outcome": "incorrect",
+    "predicted": "6.00",
+    "reference": [
+      "10.06"
+    ]
+  },
+  {
+    "id": "nfwb0046",
+    "field": "total_amount",
+    "outcome": "incorrect",
+    "predicted": "167.60",
+    "reference": [
+      "177.66"
+    ]
+  },
+  {
+    "id": "nfyb0108",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "902012"
+    ]
+  },
+  {
+    "id": "nfyb0108",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "351B"
+    ]
+  },
+  {
+    "id": "nfyb0108",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1989-02-03"
+    ]
+  },
+  {
+    "id": "nfyb0108",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1800.00"
+    ]
+  },
+  {
+    "id": "nggg0027",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "00001502"
+    ]
+  },
+  {
+    "id": "nggg0027",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1990-03-01"
+    ]
+  },
+  {
+    "id": "nggg0027",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1990-03-31"
+    ]
+  },
+  {
+    "id": "nggg0027",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "18.96"
+    ]
+  },
+  {
+    "id": "nggg0027",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "342.46"
+    ]
+  },
+  {
+    "id": "nhnd0145",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "172941"
+    ]
+  },
+  {
+    "id": "nhnd0145",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1992-10-19"
+    ]
+  },
+  {
+    "id": "nhnd0145",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "4021.16"
+    ]
+  },
+  {
+    "id": "njkv0007",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "EIL09510230"
+    ]
+  },
+  {
+    "id": "njkv0007",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1995-08-24"
+    ]
+  },
+  {
+    "id": "njkv0007",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "601.87"
+    ]
+  },
+  {
+    "id": "njvl0044",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1401-5201"
+    ]
+  },
+  {
+    "id": "njvl0044",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "50.82"
+    ]
+  },
+  {
+    "id": "nkxd0060",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "21661"
+    ]
+  },
+  {
+    "id": "nkxd0060",
+    "field": "total_amount",
+    "outcome": "correct",
+    "predicted": "16390.00",
+    "reference": [
+      "16390.00"
+    ]
+  },
+  {
+    "id": "nlbw0181",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "9908195"
+    ]
+  },
+  {
+    "id": "nlbw0181",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1999-08-30"
+    ]
+  },
+  {
+    "id": "nljd0152",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "94083"
+    ]
+  },
+  {
+    "id": "nljd0152",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1997-11-23"
+    ]
+  },
+  {
+    "id": "nljd0152",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1997-12-23"
+    ]
+  },
+  {
+    "id": "nljd0152",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1848.30"
+    ]
+  },
+  {
+    "id": "npdw0051",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "73037",
+    "reference": [
+      "73037"
+    ]
+  },
+  {
+    "id": "npdw0051",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1306/5201"
+    ]
+  },
+  {
+    "id": "npdw0051",
+    "field": "total_amount",
+    "outcome": "incorrect",
+    "predicted": "4915.00",
+    "reference": [
+      "5209.90"
+    ]
+  },
+  {
+    "id": "npkk0143",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "96499"
+    ]
+  },
+  {
+    "id": "npkk0143",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "408.90"
+    ]
+  },
+  {
+    "id": "npvf0145",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "nqhd0060",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "5888"
+    ]
+  },
+  {
+    "id": "nqhd0060",
+    "field": "invoice_date",
+    "outcome": "incorrect",
+    "predicted": "2004-03-28",
+    "reference": [
+      "2001-02-26"
+    ]
+  },
+  {
+    "id": "nqhd0060",
+    "field": "due_date",
+    "outcome": "incorrect",
+    "predicted": "2004-03-28",
+    "reference": [
+      "2001-03-28"
+    ]
+  },
+  {
+    "id": "nqhd0060",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "30.53"
+    ]
+  },
+  {
+    "id": "nqpl0094",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "7273060981"
+    ]
+  },
+  {
+    "id": "nqpl0094",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1999-05-03"
+    ]
+  },
+  {
+    "id": "nqpl0094",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1999-05-18"
+    ]
+  },
+  {
+    "id": "nqpl0094",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "38.00"
+    ]
+  },
+  {
+    "id": "nqpl0094",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "38.00"
+    ]
+  },
+  {
+    "id": "ntdm0045",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "ntdn0001",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2198"
+    ]
+  },
+  {
+    "id": "ntdn0001",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1977-02-04"
+    ]
+  },
+  {
+    "id": "ntdn0001",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2607.00"
+    ]
+  },
+  {
+    "id": "ntxf0107",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "P3677671"
+    ]
+  },
+  {
+    "id": "ntxf0107",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1992-03-09"
+    ]
+  },
+  {
+    "id": "ntxf0107",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1992-03-24"
+    ]
+  },
+  {
+    "id": "nzjh0042",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "G7866655"
+    ]
+  },
+  {
+    "id": "nzjh0042",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-04-23"
+    ]
+  },
+  {
+    "id": "nzjh0042",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-05-08"
+    ]
+  },
+  {
+    "id": "nzjh0042",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "442.49"
+    ]
+  },
+  {
+    "id": "pfnm0085",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "16779"
+    ]
+  },
+  {
+    "id": "pfnm0085",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1998-06-02"
+    ]
+  },
+  {
+    "id": "pfnm0085",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "28255.00"
+    ]
+  },
+  {
+    "id": "pgwj0091",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "51036"
+    ]
+  },
+  {
+    "id": "pgwj0091",
+    "field": "invoice_date",
+    "outcome": "incorrect",
+    "predicted": "1997-09-10",
+    "reference": [
+      "1997-04-01"
+    ]
+  },
+  {
+    "id": "phfm0045",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "86237"
+    ]
+  },
+  {
+    "id": "phfm0045",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1992-10-15"
+    ]
+  },
+  {
+    "id": "phfm0045",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "740.00"
+    ]
+  },
+  {
+    "id": "pjvh0129",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1984-04-17"
+    ]
+  },
+  {
+    "id": "pjvh0129",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "8000.00"
+    ]
+  },
+  {
+    "id": "pjxf0107",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "3668"
+    ]
+  },
+  {
+    "id": "pjxf0107",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1990-11-13"
+    ]
+  },
+  {
+    "id": "pjxf0107",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "3421.00"
+    ]
+  },
+  {
+    "id": "pkvh0048",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "PS-2120217"
+    ]
+  },
+  {
+    "id": "pkvh0048",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "803.70"
+    ]
+  },
+  {
+    "id": "pkwn0016",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "125"
+    ]
+  },
+  {
+    "id": "pkwn0016",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1999-01-01"
+    ]
+  },
+  {
+    "id": "pkwn0016",
+    "field": "total_amount",
+    "outcome": "correct",
+    "predicted": "860.00",
+    "reference": [
+      "860.00"
+    ]
+  },
+  {
+    "id": "pmgh0144",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1983-05-19"
+    ]
+  },
+  {
+    "id": "pmgh0144",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1983-05-30"
+    ]
+  },
+  {
+    "id": "pmgh0144",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "100000"
+    ]
+  },
+  {
+    "id": "pnnp0115",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2244.90"
+    ]
+  },
+  {
+    "id": "ppfj0064",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "B229572"
+    ]
+  },
+  {
+    "id": "ppfj0064",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "52660"
+    ]
+  },
+  {
+    "id": "ppfj0064",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1999-04-19"
+    ]
+  },
+  {
+    "id": "ppfj0064",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "14.11"
+    ]
+  },
+  {
+    "id": "ppfj0064",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "185.11"
+    ]
+  },
+  {
+    "id": "pplj0110",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "17891114",
+    "reference": [
+      "1789111"
+    ]
+  },
+  {
+    "id": "pplj0110",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "348C"
+    ]
+  },
+  {
+    "id": "pplj0110",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "5000.00"
+    ]
+  },
+  {
+    "id": "pqmf0145",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "817391"
+    ]
+  },
+  {
+    "id": "pqmf0145",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-08-31"
+    ]
+  },
+  {
+    "id": "ptkv0039",
+    "field": "invoice_date",
+    "outcome": "incorrect",
+    "predicted": "1992-04-23",
+    "reference": [
+      "1999-04-23"
+    ]
+  },
+  {
+    "id": "ptkv0039",
+    "field": "amount_due",
+    "outcome": "incorrect",
+    "predicted": "1458.27",
+    "reference": [
+      "145827"
+    ]
+  },
+  {
+    "id": "ptkv0039",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1458.27"
+    ]
+  },
+  {
+    "id": "pyfm0189",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "8100011566"
+    ]
+  },
+  {
+    "id": "pyfm0189",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2003-09-15"
+    ]
+  },
+  {
+    "id": "pyfm0189",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "61280.00"
+    ]
+  },
+  {
+    "id": "pymp0031",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "29246"
+    ]
+  },
+  {
+    "id": "pymp0031",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1987-04-29"
+    ]
+  },
+  {
+    "id": "pymp0031",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "470.40"
+    ]
+  },
+  {
+    "id": "qgkw0037",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "137079690"
+    ]
+  },
+  {
+    "id": "qgkw0037",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1989-09-29"
+    ]
+  },
+  {
+    "id": "qgmh0008",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "T00-0104",
+    "reference": [
+      "T00-0101"
+    ]
+  },
+  {
+    "id": "qgmh0008",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "42514940"
+    ]
+  },
+  {
+    "id": "qgmh0008",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2000-12-22"
+    ]
+  },
+  {
+    "id": "qgng0129",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2L"
+    ]
+  },
+  {
+    "id": "qgng0129",
+    "field": "purchase_order_number",
+    "outcome": "incorrect",
+    "predicted": "2448",
+    "reference": [
+      "244B"
+    ]
+  },
+  {
+    "id": "qgng0129",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1981-09-09"
+    ]
+  },
+  {
+    "id": "qgng0129",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "123000.00"
+    ]
+  },
+  {
+    "id": "qhpb0025",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1997-07-28"
+    ]
+  },
+  {
+    "id": "qhpy0036",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "05107903"
+    ]
+  },
+  {
+    "id": "qhpy0036",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1979-05-10"
+    ]
+  },
+  {
+    "id": "qhpy0036",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1285.96"
+    ]
+  },
+  {
+    "id": "qkmp0115",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "5539"
+    ]
+  },
+  {
+    "id": "qkmp0115",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1985-06-10"
+    ]
+  },
+  {
+    "id": "qlhn0009",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "94-2805"
+    ]
+  },
+  {
+    "id": "qlhn0009",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "27000.00"
+    ]
+  },
+  {
+    "id": "qljn0026",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "32448090",
+    "reference": [
+      "J244809J"
+    ]
+  },
+  {
+    "id": "qljn0026",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "NONE"
+    ]
+  },
+  {
+    "id": "qljn0026",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "38.00"
+    ]
+  },
+  {
+    "id": "qmjp0115",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "708005"
+    ]
+  },
+  {
+    "id": "qmjp0115",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "006A"
+    ]
+  },
+  {
+    "id": "qmjp0115",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1987-02-06"
+    ]
+  },
+  {
+    "id": "qmjp0115",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1350.00"
+    ]
+  },
+  {
+    "id": "qnvf0025",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1997-06-01"
+    ]
+  },
+  {
+    "id": "qnvf0025",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "715.00"
+    ]
+  },
+  {
+    "id": "qpgm0045",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "qqbl0010",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "902014"
+    ]
+  },
+  {
+    "id": "qqbl0010",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1989-02-03"
+    ]
+  },
+  {
+    "id": "qqbl0010",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "297500"
+    ]
+  },
+  {
+    "id": "qxcw0148",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1984-06-01"
+    ]
+  },
+  {
+    "id": "qxcw0148",
+    "field": "total_tax",
+    "outcome": "correct",
+    "predicted": "4.86",
+    "reference": [
+      "4.86"
+    ]
+  },
+  {
+    "id": "qzmg0129",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1543-1"
+    ]
+  },
+  {
+    "id": "qzmg0129",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "216A"
+    ]
+  },
+  {
+    "id": "qzmg0129",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1983-11-14"
+    ]
+  },
+  {
+    "id": "qzmg0129",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "7950.00"
+    ]
+  },
+  {
+    "id": "rnfb0105",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "00617"
+    ]
+  },
+  {
+    "id": "rnfb0105",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1989-10-12"
+    ]
+  },
+  {
+    "id": "rnfb0105",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1989-10-30"
+    ]
+  },
+  {
+    "id": "rnfb0105",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "30676.93"
+    ]
+  },
+  {
+    "id": "rpmp0137",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "ESITMATE"
+    ]
+  },
+  {
+    "id": "rpwp0009",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1709"
+    ]
+  },
+  {
+    "id": "rpwp0009",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1998-09-11"
+    ]
+  },
+  {
+    "id": "rpxv0061",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "RQ8708"
+    ]
+  },
+  {
+    "id": "rpxv0061",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1998-06-29"
+    ]
+  },
+  {
+    "id": "rpxv0061",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "104.10"
+    ]
+  },
+  {
+    "id": "rqkh0042",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "F9843805"
+    ]
+  },
+  {
+    "id": "rqkh0042",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-03-06"
+    ]
+  },
+  {
+    "id": "rqkh0042",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-03-21"
+    ]
+  },
+  {
+    "id": "rqkh0042",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "44.40"
+    ]
+  },
+  {
+    "id": "rskw0073",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "77-10-100"
+    ]
+  },
+  {
+    "id": "rskw0073",
+    "field": "purchase_order_number",
+    "outcome": "spurious",
+    "predicted": "60607",
+    "reference": []
+  },
+  {
+    "id": "rskw0073",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1977-10-05"
+    ]
+  },
+  {
+    "id": "rskw0073",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "60.00"
+    ]
+  },
+  {
+    "id": "rtnb0108",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "807508",
+    "reference": [
+      "80750B"
+    ]
+  },
+  {
+    "id": "rtnb0108",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "130000"
+    ]
+  },
+  {
+    "id": "rxhv0031",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "16042.50"
+    ]
+  },
+  {
+    "id": "rypm0019",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "3063"
+    ]
+  },
+  {
+    "id": "rzfp0026",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "13000.00"
+    ]
+  },
+  {
+    "id": "sfbx0063",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "10052R"
+    ]
+  },
+  {
+    "id": "sfbx0063",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1987-09-01"
+    ]
+  },
+  {
+    "id": "sfbx0063",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1987-09-11"
+    ]
+  },
+  {
+    "id": "sfbx0063",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "11804.80"
+    ]
+  },
+  {
+    "id": "sfjb0138",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1993-04-18"
+    ]
+  },
+  {
+    "id": "sfjb0138",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "3194.56"
+    ]
+  },
+  {
+    "id": "sfjb0138",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "sfwb0046",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "133255698"
+    ]
+  },
+  {
+    "id": "sfwb0046",
+    "field": "purchase_order_number",
+    "outcome": "incorrect",
+    "predicted": "0000",
+    "reference": [
+      "J129667"
+    ]
+  },
+  {
+    "id": "sfwb0046",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1987-11-09"
+    ]
+  },
+  {
+    "id": "sfwb0046",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "92.52"
+    ]
+  },
+  {
+    "id": "sfwb0046",
+    "field": "total_amount",
+    "outcome": "incorrect",
+    "predicted": "1542.00",
+    "reference": [
+      "1634.52"
+    ]
+  },
+  {
+    "id": "sfyx0118",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1356"
+    ]
+  },
+  {
+    "id": "sfyx0118",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1994-01-24"
+    ]
+  },
+  {
+    "id": "sfyx0118",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "15769.00"
+    ]
+  },
+  {
+    "id": "sgbx0063",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1987-06-08"
+    ]
+  },
+  {
+    "id": "sgbx0063",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "6568.80"
+    ]
+  },
+  {
+    "id": "skhf0034",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "89-135"
+    ]
+  },
+  {
+    "id": "skhf0034",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1989-03-07"
+    ]
+  },
+  {
+    "id": "skhf0034",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "39522.93"
+    ]
+  },
+  {
+    "id": "skpv0105",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "5-129"
+    ]
+  },
+  {
+    "id": "skpv0105",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1986-04-28"
+    ]
+  },
+  {
+    "id": "skpv0105",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "8742.50"
+    ]
+  },
+  {
+    "id": "skxd0060",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "20971"
+    ]
+  },
+  {
+    "id": "skxd0060",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "16322.25"
+    ]
+  },
+  {
+    "id": "smnp0031",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "5465"
+    ]
+  },
+  {
+    "id": "smnp0031",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "177.89"
+    ]
+  },
+  {
+    "id": "snjp0107",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "10718"
+    ]
+  },
+  {
+    "id": "snmp0115",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "4817"
+    ]
+  },
+  {
+    "id": "snmp0115",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "012A"
+    ]
+  },
+  {
+    "id": "snmp0115",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1984-07-12"
+    ]
+  },
+  {
+    "id": "snmp0115",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "180000"
+    ]
+  },
+  {
+    "id": "symf0145",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "83502"
+    ]
+  },
+  {
+    "id": "symf0145",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-12-13"
+    ]
+  },
+  {
+    "id": "symf0145",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "5070.00"
+    ]
+  },
+  {
+    "id": "syng0129",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "1-4",
+    "reference": [
+      "1402-5"
+    ]
+  },
+  {
+    "id": "syng0129",
+    "field": "purchase_order_number",
+    "outcome": "correct",
+    "predicted": "43-A",
+    "reference": [
+      "43-A"
+    ]
+  },
+  {
+    "id": "syng0129",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1981-02-13"
+    ]
+  },
+  {
+    "id": "syng0129",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0"
+    ]
+  },
+  {
+    "id": "syng0129",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "10370.00"
+    ]
+  },
+  {
+    "id": "sypy0060",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "001-3050046",
+    "reference": [
+      "001-3050066"
+    ]
+  },
+  {
+    "id": "tfnh0039",
+    "field": "purchase_order_number",
+    "outcome": "spurious",
+    "predicted": "S7/",
+    "reference": []
+  },
+  {
+    "id": "tfnh0039",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1989-04-17"
+    ]
+  },
+  {
+    "id": "tfnh0039",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1989-05-02"
+    ]
+  },
+  {
+    "id": "tfnh0039",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "8.50"
+    ]
+  },
+  {
+    "id": "thgp0041",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1985-10-08"
+    ]
+  },
+  {
+    "id": "thgp0041",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "864.05"
+    ]
+  },
+  {
+    "id": "tjcv0027",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "052517"
+    ]
+  },
+  {
+    "id": "tjcv0027",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "33.75"
+    ]
+  },
+  {
+    "id": "tjwn0019",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "09511"
+    ]
+  },
+  {
+    "id": "tjwn0019",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1995-07-31"
+    ]
+  },
+  {
+    "id": "tjwn0019",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "67798.32"
+    ]
+  },
+  {
+    "id": "tjxp0031",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "CS39593"
+    ]
+  },
+  {
+    "id": "tjxp0031",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1987-05-31"
+    ]
+  },
+  {
+    "id": "tjxp0031",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "315.35"
+    ]
+  },
+  {
+    "id": "tkff0071",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "12891"
+    ]
+  },
+  {
+    "id": "tkff0071",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1985-01-15"
+    ]
+  },
+  {
+    "id": "tkff0071",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "48348.00"
+    ]
+  },
+  {
+    "id": "tkkk0010",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "00902"
+    ]
+  },
+  {
+    "id": "tkkk0010",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1993-04-08"
+    ]
+  },
+  {
+    "id": "tkkk0010",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1993-04-26"
+    ]
+  },
+  {
+    "id": "tkkk0010",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "40013.81"
+    ]
+  },
+  {
+    "id": "tngn0205",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "MJA/729630/"
+    ]
+  },
+  {
+    "id": "tngn0205",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1985-10-08"
+    ]
+  },
+  {
+    "id": "tngn0205",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "162.00"
+    ]
+  },
+  {
+    "id": "tnvf0145",
+    "field": "amount_due",
+    "outcome": "incorrect",
+    "predicted": "1420.02",
+    "reference": [
+      "142002"
+    ]
+  },
+  {
+    "id": "tnvf0145",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "tphh0144",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1982-12-20"
+    ]
+  },
+  {
+    "id": "tphh0144",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1982-12-30"
+    ]
+  },
+  {
+    "id": "tphh0144",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "3986.47"
+    ]
+  },
+  {
+    "id": "trvf0145",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "174.84"
+    ]
+  },
+  {
+    "id": "trvf0145",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "tyvk0067",
+    "field": "invoice_number",
+    "outcome": "incorrect",
+    "predicted": "ROG8B",
+    "reference": [
+      "R068B"
+    ]
+  },
+  {
+    "id": "tyvk0067",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "886447"
+    ]
+  },
+  {
+    "id": "tzgv0061",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1998-03-19"
+    ]
+  },
+  {
+    "id": "tzgv0061",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2163287"
+    ]
+  },
+  {
+    "id": "xfcv0206",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "MJA/7307762/"
+    ]
+  },
+  {
+    "id": "xfcv0206",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1985-11-07"
+    ]
+  },
+  {
+    "id": "xfcv0206",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2469.00"
+    ]
+  },
+  {
+    "id": "xkbf0026",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1994-09-30"
+    ]
+  },
+  {
+    "id": "xkbf0026",
+    "field": "amount_due",
+    "outcome": "correct",
+    "predicted": "1532.45",
+    "reference": [
+      "1532.45"
+    ]
+  },
+  {
+    "id": "xkfp0094",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "PR11-004604"
+    ]
+  },
+  {
+    "id": "xkfp0094",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "NOV2499"
+    ]
+  },
+  {
+    "id": "xkfp0094",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "DEC1499"
+    ]
+  },
+  {
+    "id": "xkfp0094",
+    "field": "total_amount",
+    "outcome": "incorrect",
+    "predicted": "41070.37",
+    "reference": [
+      "91943.91"
+    ]
+  },
+  {
+    "id": "xlhd0051",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "96144"
+    ]
+  },
+  {
+    "id": "xlhd0051",
+    "field": "purchase_order_number",
+    "outcome": "incorrect",
+    "predicted": "8405",
+    "reference": [
+      "84057/1308"
+    ]
+  },
+  {
+    "id": "xlhd0051",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "353.85"
+    ]
+  },
+  {
+    "id": "xmjb0108",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "30052"
+    ]
+  },
+  {
+    "id": "xmjb0108",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "382550"
+    ]
+  },
+  {
+    "id": "xpnd0216",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "3568"
+    ]
+  },
+  {
+    "id": "xpnd0216",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1986-09-17"
+    ]
+  },
+  {
+    "id": "xpnd0216",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "795.97"
+    ]
+  },
+  {
+    "id": "xpnd0216",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2495.97"
+    ]
+  },
+  {
+    "id": "xpnx0025",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "057749"
+    ]
+  },
+  {
+    "id": "xpnx0025",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1997-10-24"
+    ]
+  },
+  {
+    "id": "xpnx0025",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "xpnx0025",
+    "field": "total_amount",
+    "outcome": "incorrect",
+    "predicted": "0.00",
+    "reference": [
+      "225.22"
+    ]
+  },
+  {
+    "id": "xqpv0126",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "3761"
+    ]
+  },
+  {
+    "id": "xqpv0126",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "04-90-0205-9251-560"
+    ]
+  },
+  {
+    "id": "xqpv0126",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1986-11-17"
+    ]
+  },
+  {
+    "id": "xqpv0126",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "14007.53"
+    ]
+  },
+  {
+    "id": "yjhd0006",
+    "field": "purchase_order_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "VERBALTEENHIP"
+    ]
+  },
+  {
+    "id": "yjhd0006",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2003-02-10"
+    ]
+  },
+  {
+    "id": "ylfh0144",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1983-11-17"
+    ]
+  },
+  {
+    "id": "ylfh0144",
+    "field": "due_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1983-11-29"
+    ]
+  },
+  {
+    "id": "ylfh0144",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "6000.00"
+    ]
+  },
+  {
+    "id": "ymlb0132",
+    "field": "invoice_number",
+    "outcome": "correct",
+    "predicted": "155534-003",
+    "reference": [
+      "155534-003"
+    ]
+  },
+  {
+    "id": "ymlb0132",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1403730CR"
+    ]
+  },
+  {
+    "id": "yxhv0031",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1996-06-30"
+    ]
+  },
+  {
+    "id": "yxhv0031",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "20000.00"
+    ]
+  },
+  {
+    "id": "zfkj0110",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1984-07-24"
+    ]
+  },
+  {
+    "id": "zfkj0110",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "2050.00"
+    ]
+  },
+  {
+    "id": "zfvx0047",
+    "field": "total_tax",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "0.00"
+    ]
+  },
+  {
+    "id": "zhvg0007",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "95-2043"
+    ]
+  },
+  {
+    "id": "zhvg0007",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "81333.00"
+    ]
+  },
+  {
+    "id": "zlfd0006",
+    "field": "invoice_number",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "348"
+    ]
+  },
+  {
+    "id": "zlfd0006",
+    "field": "invoice_date",
+    "outcome": "correct",
+    "predicted": "2002-06-04",
+    "reference": [
+      "2002-06-04"
+    ]
+  },
+  {
+    "id": "zlfd0006",
+    "field": "amount_due",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "540.00"
+    ]
+  },
+  {
+    "id": "zlfd0006",
+    "field": "total_amount",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "540.00"
+    ]
+  },
+  {
+    "id": "zmxf0112",
+    "field": "invoice_number",
+    "outcome": "spurious",
+    "predicted": "12/91",
+    "reference": []
+  },
+  {
+    "id": "zmxf0112",
+    "field": "invoice_date",
+    "outcome": "missed",
+    "predicted": null,
+    "reference": [
+      "1991-08-30"
+    ]
+  },
+  {
+    "id": "zmxf0112",
+    "field": "total_amount",
+    "outcome": "incorrect",
+    "predicted": "8.55",
+    "reference": [
+      "8554"
+    ]
+  }
+]
