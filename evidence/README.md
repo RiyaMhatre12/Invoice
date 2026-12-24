@@ -25,3 +25,8 @@ Suggestions before review: a phone number proposed as purchase order (rnfb0105, 
 Accepted suggestion (krbj0062, task 20).
 
 ![Accepted suggestion (krbj0062, task 20).](screenshots/05_accepted.png)
+
+## 06_rejected_and_box_corrected
+Phone-number suggestion rejected and total_amount box moved to the net total (rnfb0105, task 9).
+
+![Phone-number suggestion rejected and total_amount box moved to the net total (rnfb0105, task 9).](screenshots/06_rejected_and_box_corrected.png)
