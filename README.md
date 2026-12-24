@@ -10,7 +10,7 @@ Offline extraction of seven invoice fields from scanned PDFs, with grounded boun
 | Split | Frozen: 200 development, 150 test |
 | Runs | Baseline and final on development and test |
 | Label Studio | 3 development invoices reviewed: accept, correct value, correct box, reject, add |
-| Notebooks | Written, not run |
+| Notebooks | Run on development documents; output in reports/notebooks/ |
 
 ## Architecture
 
