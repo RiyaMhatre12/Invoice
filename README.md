@@ -1,4 +1,4 @@
-# Invoice Understanding and Extraction
+# InvoiceLens: Invoice Understanding and Extraction
 
 Offline extraction of seven invoice fields from scanned PDFs, with grounded bounding boxes and Label Studio review.
 
@@ -11,6 +11,18 @@ Offline extraction of seven invoice fields from scanned PDFs, with grounded boun
 | Runs | Baseline and final on development and test |
 | Label Studio | 3 development invoices reviewed: accept, correct value, correct box, reject, add |
 | Notebooks | Run on development documents; output in reports/notebooks/ |
+
+## Chosen fields
+
+| Field | Why |
+|---|---|
+| `invoice_number` | Primary key for matching and duplicate-payment checks |
+| `purchase_order_number` | Links the invoice to what was ordered |
+| `invoice_date` | Accounting period and payment terms |
+| `due_date` | Payment scheduling |
+| `amount_due` | What must be paid now |
+| `total_tax` | Tax reporting; annotation label total_tax_amount |
+| `total_amount` | Annotated in INV-CDIP and often confused with amount_due |
 
 ## Architecture
 
@@ -28,9 +40,15 @@ their own copyright terms. Scans and annotations are not committed here.
 
 Important limits:
 - Only **page 1** is annotated. An unannotated value predicted from a later page is scored "unknown".
-- The dataset's download script has `<placeholder>` as its server address. The default URL in
-  `config.py` is **unverified**. If it fails, set `INVOICE_PDF_URL`, or save files by hand as `data/pdfs/<id>.pdf`
-  (each document is browsable at `https://www.industrydocuments.ucsf.edu/docs/<id>`).
+- The dataset's download script has no server address, and `uv run invoice download` failed here
+  because the download server's certificate had expired.
+
+To get the scans, after Setup run this (it needs Google Chrome, and clicks the UCSF website's own
+download buttons with certificate checking on):
+
+```bash
+uv run --with playwright python browser_download.py
+```
 
 ## Setup
 
@@ -49,8 +67,8 @@ uv run pytest
 ## Workflow (run in this order)
 
 ```bash
-uv run invoice download          # fetch PDFs; safe to re-run
-uv run invoice split             # creates the manifest ONCE
+uv run --with playwright python browser_download.py   # fetch PDFs; safe to re-run
+# The split is already committed. Do NOT run `invoice split` again.
 git add data/manifest artifacts && git commit -m "Freeze 200/150 split"
 git log -1 --format=%H           # record this and the manifest SHA-256 below
 uv run invoice validate-split
@@ -73,8 +91,12 @@ Label Studio is installed separately so it does not affect the lock file.
 uv run invoice ls-export
 export LABEL_STUDIO_LOCAL_FILES_SERVING_ENABLED=true
 export LABEL_STUDIO_LOCAL_FILES_DOCUMENT_ROOT="$PWD/data"
-uvx label-studio start
+uvx --python 3.12 label-studio@1.23.2 start
 ```
+On Windows, set the two variables with `$env:NAME="value"`. If startup fails with
+`Unknown option 'send_default_pii'`, put the lines `SENTRY_DSN=` and `FRONTEND_SENTRY_DSN=` in the
+`.env` file in the Label Studio data folder shown in the startup log.
+To edit suggestions, select a task and use **Create Annotations From Predictions**.
 1. Create a project; paste `label_studio/labeling_config.xml` under Settings, Labeling Interface.
 2. Settings, Cloud Storage, add **Local files** with path `$PWD/data/pages` (do not sync it).
 3. Import `label_studio/import_tasks.json`.
@@ -98,8 +120,8 @@ Groups are ordered by SHA-256 of `42:<first id>` and fill development up to exac
 model results are used. The hash threshold is a first choice: look at the listed duplicate groups before committing.
 Vendor and layout coverage are not balanced, and INV-CDIP annotations carry no vendor label.
 
-- Manifest SHA-256: _pending_
-- Freeze commit: _pending_
+- Manifest SHA-256: `c3034741f9a86da1dbb2193b52c248e046b260e095a44107104e488f758d6741`
+- Freeze commit: `80e72fac96323b58f87963c3ea9a091f9aa9fb12`
 
 ## Disclosure
 Before any split existed, the coding assistant counted field labels across all 350 annotations and printed
@@ -150,3 +172,17 @@ Details: [comparison report](reports/comparison_report.md), [error analysis](rep
 
 ## Model
 Tesseract 5.5.6 LSTM, eng traineddata 4.00.00alpha:eng:synth20170629, Apache-2.0. At most about 0.4 million parameters (upper bound from the 401,636-byte LSTM component; exact count not determined). No other model is used.
+
+## Future improvements
+- Join values that OCR splits into several words, and try deskew and denoise.
+- Handle day-first dates and skip phone numbers as purchase orders.
+- Prefer the net payable total over the gross total.
+- Balance vendors and layouts in the split if labels for them become available.
+
+## Deliverables
+[Split manifest](data/manifest/split_manifest.json), [outputs](outputs/), [reports](reports/),
+[Label Studio files](label_studio/), [notebooks](notebooks/), [tests](tests/), [process log](PROCESS.md).
+
+## AI assistance
+I built and debugged this project with Claude (chat). See the commit history, PROCESS.md and
+[agent traces](agent_traces/README.md).
