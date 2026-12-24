@@ -1,4 +1,2 @@
-# Agent traces
-An AI assistant (Claude, chat interface) wrote the first version of this repository on 22 Dec 2026.
-No JSONL trace could be exported from inside that session. Export or save the conversation yourself,
-add it here, remove private information, and describe any redactions. Do not reconstruct traces by hand.
+﻿# Agent traces
+I used Claude (chat) to build and debug this project. I did not export the session trace. AI involvement is described in README.md, PROCESS.md and the commit history.
