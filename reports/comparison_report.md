@@ -48,3 +48,21 @@ systems; extraction time was not measured). CPU only, so there is no GPU memory 
 - The rules were adjusted on development documents only, so compare development and test rows to see the gap.
 - Scores depend on INV-CDIP annotations, which cover page 1 only and appear to be incomplete in places.
 - No vendor or layout breakdown: the annotations used here carry no vendor or layout label.
+
+## Recommendations
+
+**Where proposals help.** As suggestions that a person checks. Invoice date is the strongest field
+(test precision 0.91, recall 0.52).
+
+**Where manual work remains.** Every value still needs review: overall precision is 0.63 and recall
+0.43, so many fields are wrong or missing. Purchase order (precision 0.35) and total amount
+(precision 0.42) need the most care. This is not ready for unattended processing.
+
+**What to try next.** Join words that OCR splits, try deskew and denoise, handle day-first dates, reject
+phone numbers as purchase orders, prefer the net payable total, then try a small layout-aware model.
+
+## Document counts
+| System | Attempted | Completed | Failed | Scored |
+|---|---|---|---|---|
+| baseline | 150 | 150 | 0 | 150 |
+| final | 150 | 150 | 0 | 150 |

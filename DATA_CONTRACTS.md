@@ -30,3 +30,198 @@ Identifiers: uppercase, outer punctuation removed. Scoring normalises prediction
 An incorrect value counts against precision and recall. `missed`: annotated, nothing predicted.
 `spurious`: predicted on page 1, nothing annotated. `unknown`: predicted on a later page with no annotation; excluded.
 Value-and-location: correct value, page 1, IoU >= 0.50 for the selected proposal only.
+
+## Real examples
+Real records for document `rnfb0105`. Task and export examples are shortened.
+
+### Extraction record
+```json
+{
+  "id": "rnfb0105",
+  "filename": "rnfb0105.pdf",
+  "fileurl": "https://download.industrydocuments.ucsf.edu/r/n/f/b/rnfb0105/rnfb0105.pdf",
+  "fields": {
+    "invoice_number": null,
+    "purchase_order_number": "689-8200",
+    "invoice_date": null,
+    "due_date": null,
+    "amount_due": null,
+    "total_tax": null,
+    "total_amount": "36090.51"
+  }
+}
+```
+
+### Grounded proposal
+```json
+{
+  "proposal_id": "5f31394ba9cd98f4",
+  "document_id": "rnfb0105",
+  "field": "purchase_order_number",
+  "value": "689-8200",
+  "page": 1,
+  "bbox": [
+    1263,
+    210,
+    1360,
+    227
+  ],
+  "width": 1706,
+  "height": 2214,
+  "source_text": "P.O. -> 689-8200",
+  "ocr_confidence": 0.94,
+  "confidence": 0.6863,
+  "rule": "keyword:po:right",
+  "version": "rules-0.2 (ignore P.O. Box)",
+  "run_id": "20261223T052752Z",
+  "selected": true
+}
+```
+
+### Label Studio import task
+```json
+{
+  "data": {
+    "document_id": "rnfb0105",
+    "pages": [
+      "/data/local-files/?d=pages/rnfb0105/page_1.png"
+    ]
+  },
+  "predictions": [
+    {
+      "model_version": "final",
+      "result": [
+        {
+          "id": "5f31394ba9cd98f4",
+          "to_name": "scan",
+          "item_index": 0,
+          "original_width": 1706,
+          "original_height": 2214,
+          "from_name": "field",
+          "type": "rectanglelabels",
+          "value": {
+            "x": 74.03282532239156,
+            "y": 9.48509485094851,
+            "width": 5.685814771395076,
+            "height": 0.7678410117434508,
+            "rotation": 0,
+            "rectanglelabels": [
+              "purchase_order_number"
+            ]
+          }
+        },
+        {
+          "id": "5f31394ba9cd98f4",
+          "to_name": "scan",
+          "item_index": 0,
+          "original_width": 1706,
+          "original_height": 2214,
+          "from_name": "value",
+          "type": "textarea",
+          "value": {
+            "x": 74.03282532239156,
+            "y": 9.48509485094851,
+            "width": 5.685814771395076,
+            "height": 0.7678410117434508,
+            "rotation": 0,
+            "text": [
+              "689-8200"
+            ]
+          }
+        }
+      ]
+    }
+  ]
+}
+```
+
+### Reviewed export
+```json
+{
+  "id": 9,
+  "data": {
+    "document_id": "rnfb0105",
+    "pages": [
+      "/data/local-files/?d=pages/rnfb0105/page_1.png"
+    ]
+  },
+  "annotations": [
+    {
+      "id": 4,
+      "result": [
+        {
+          "original_width": 1706,
+          "original_height": 2214,
+          "image_rotation": 0,
+          "item_index": 0,
+          "value": {
+            "x": 88.5,
+            "y": 40.01806684733514,
+            "width": 9.55451348182884,
+            "height": 1.3098464317976513,
+            "rotation": 0,
+            "rectanglelabels": [
+              "total_amount"
+            ]
+          },
+          "id": "4a6802fbc4e6254b",
+          "from_name": "field",
+          "to_name": "scan",
+          "type": "rectanglelabels",
+          "origin": "manual"
+        },
+        {
+          "original_width": 1706,
+          "original_height": 2214,
+          "image_rotation": 0,
+          "item_index": 0,
+          "value": {
+            "x": 88.5,
+            "y": 40.01806684733514,
+            "width": 9.55451348182884,
+            "height": 1.3098464317976513,
+            "rotation": 0,
+            "text": [
+              "30676.93"
+            ]
+          },
+          "id": "4a6802fbc4e6254b",
+          "from_name": "value",
+          "to_name": "scan",
+          "type": "textarea",
+          "origin": "manual"
+        }
+      ]
+    }
+  ]
+}
+```
+
+### Review change
+```json
+{
+  "task_id": 9,
+  "document_id": "rnfb0105",
+  "proposal_id": "4a6802fbc4e6254b",
+  "action": "correct_value_and_box",
+  "field": "total_amount",
+  "page": 1,
+  "original_value": "36090.51",
+  "corrected_value": "30676.93",
+  "original_box": [
+    74.5,
+    40.02,
+    9.55,
+    1.31
+  ],
+  "corrected_box": [
+    88.5,
+    40.02,
+    9.55,
+    1.31
+  ]
+}
+```
+
+## About fileurl
+`fileurl` is the UCSF download-server address for each ID. Requests to it failed here with an expired certificate. The working document page is `https://www.industrydocuments.ucsf.edu/docs/<id>`.

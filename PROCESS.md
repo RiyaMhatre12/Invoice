@@ -22,3 +22,9 @@ Record only what really happened.
 
 ## What I learned
 - __
+
+## Key events
+- Split committed: 2026-12-22 22:35:59 +0530
+- Frozen solution commit 9b32f9f: 2026-12-23 11:04:55 +0530
+- First test run (UTC run id): 20261223T123143Z; scored the same day.
+- After testing: reports, notebooks and documentation only. Extraction code and rules were not changed.

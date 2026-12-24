@@ -186,3 +186,6 @@ Tesseract 5.5.6 LSTM, eng traineddata 4.00.00alpha:eng:synth20170629, Apache-2.0
 ## AI assistance
 I built and debugged this project with Claude (chat). See the commit history, PROCESS.md and
 [agent traces](agent_traces/README.md).
+
+## Evidence and recommendations
+[Captioned screenshots](evidence/README.md), [recommendations](reports/comparison_report.md#recommendations), [real data examples](DATA_CONTRACTS.md#real-examples). `fileurl` is the UCSF download-server address for each ID. Requests to it failed here with an expired certificate. The working document page is `https://www.industrydocuments.ucsf.edu/docs/<id>`.
