@@ -64,6 +64,12 @@ cp -r ../inv-cdip/annotation data/inv_cdip/annotation
 uv run pytest
 ```
 
+**Re-running scoring without inference:** the saved predictions are in `outputs/`, but scoring compares them
+with the reference annotations, which are not committed. Copy them as shown above (the `cp -r` line), then run
+`uv run invoice evaluate test baseline` and `uv run invoice evaluate test final`. Without the annotations,
+validation commands (`validate-split`, `validate`) still work, and one test is skipped
+("annotations not fetched"). Re-running scoring does not need the scans or Tesseract.
+
 ## Workflow (run in this order)
 
 ```bash
