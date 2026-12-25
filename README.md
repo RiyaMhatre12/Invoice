@@ -187,5 +187,12 @@ Tesseract 5.5.6 LSTM, eng traineddata 4.00.00alpha:eng:synth20170629, Apache-2.0
 I built and debugged this project with Claude (chat). See the commit history, PROCESS.md and
 [agent traces](agent_traces/README.md).
 
+## Redactions
+The Label Studio export ([label_studio/reviewed_export.json](label_studio/reviewed_export.json)) originally
+contained the reviewer's account email in two places (the draft `user` and `created_username` fields). On
+25 Dec 2026 both were replaced with `reviewer@redacted.invalid`. Nothing else in the file was changed. The
+original is kept locally and is not published. Git history was not rewritten, because that would change commit
+hashes after the freeze, so commits from `047f398` up to this redaction still contain the original email.
+
 ## Evidence and recommendations
 [Captioned screenshots](evidence/README.md), [recommendations](reports/comparison_report.md#recommendations), [real data examples](DATA_CONTRACTS.md#real-examples). `fileurl` is the UCSF download-server address for each ID. Requests to it failed here with an expired certificate. The working document page is `https://www.industrydocuments.ucsf.edu/docs/<id>`.
