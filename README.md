@@ -190,8 +190,9 @@ Tesseract 5.5.6 LSTM, eng traineddata 4.00.00alpha:eng:synth20170629, Apache-2.0
 [Label Studio files](label_studio/), [notebooks](notebooks/), [tests](tests/), [process log](PROCESS.md).
 
 ## AI assistance
-I built and debugged this project with Claude (chat). See the commit history, PROCESS.md and
-[agent traces](agent_traces/README.md).
+I built and debugged this project with Claude (chat on claude.ai). The exported session is committed as
+[agent_traces/claude_chat_inv-cdip_2026-12-22_to_25.jsonl](agent_traces/claude_chat_inv-cdip_2026-12-22_to_25.jsonl);
+its scope, limits and redactions are in [agent traces](agent_traces/README.md). See also PROCESS.md and the commit history.
 
 ## Redactions
 The Label Studio export ([label_studio/reviewed_export.json](label_studio/reviewed_export.json)) originally
